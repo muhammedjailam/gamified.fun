@@ -1,0 +1,3163 @@
+{
+ "sprites": {
+  "oasis": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #c89a62, with an eight-pointed star motif inlaid in #2fb5a8 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #c89a62, with a few moss patches and a faint #2fb5a8 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#9a6435 wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "cloudLibrary": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #d8cfee, with an eight-pointed star motif inlaid in #ff9f43 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #d8cfee, with a few moss patches and a faint #ff9f43 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8e5b3a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "garden": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #e9d7b9, with an eight-pointed star motif inlaid in #ff6f91 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #e9d7b9, with a few moss patches and a faint #ff6f91 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a5a32 wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "sea": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #5a8fa8, with an eight-pointed star motif inlaid in #ff7f7f and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #5a8fa8, with a few moss patches and a faint #ff7f7f rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#7a5a3a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "space": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #6b6f8f, with an eight-pointed star motif inlaid in #ff7ab8 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #6b6f8f, with a few moss patches and a faint #ff7ab8 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#5a4a6a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "crystal": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #4a6a90, with an eight-pointed star motif inlaid in #e07aff and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #4a6a90, with a few moss patches and a faint #e07aff rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#6a4a3a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "bazaar": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #d0a070, with an eight-pointed star motif inlaid in #2bb3a3 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #d0a070, with a few moss patches and a faint #2bb3a3 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a4a22 wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "islands": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #d8c08a, with an eight-pointed star motif inlaid in #ff8a5c and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #d8c08a, with a few moss patches and a faint #ff8a5c rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#9a6a3a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "phoenix": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #c08a6a, with an eight-pointed star motif inlaid in #ffd23f and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #c08a6a, with a few moss patches and a faint #ffd23f rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#7a3a1a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "highlands": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #b0a080, with an eight-pointed star motif inlaid in #3a8fd8 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #b0a080, with a few moss patches and a faint #3a8fd8 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a5a2a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "jungle": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #8a9a6a, with an eight-pointed star motif inlaid in #ff5a3c and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #8a9a6a, with a few moss patches and a faint #ff5a3c rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#7a4a22 wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "tundra": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #b8d0e8, with an eight-pointed star motif inlaid in #5affc0 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #b8d0e8, with a few moss patches and a faint #5affc0 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#6a5a4a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "courtyard": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #e0c090, with an eight-pointed star motif inlaid in #2a8f7a and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #e0c090, with a few moss patches and a faint #2a8f7a rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a5a32 wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "voyage": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #a89070, with an eight-pointed star motif inlaid in #ffb347 and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #a89070, with a few moss patches and a faint #ffb347 rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a5a2a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ],
+  "celestial": [
+   {
+    "name": "obstacle_pillar",
+    "size": "1024x1536",
+    "prompt": "An ancient carved stone pillar, stone colour #e8d8b0, with an eight-pointed star motif inlaid in #7a5aff and a little ivy, standing upright. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, front view, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_boulder",
+    "size": "1024x1024",
+    "prompt": "A round friendly boulder, stone colour #e8d8b0, with a few moss patches and a faint #7a5aff rune swirl. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   },
+   {
+    "name": "obstacle_chest",
+    "size": "1024x1024",
+    "prompt": "A closed wooden treasure chest (#8a6a3a wood) with gold bands and a gold lock, side view. High-quality 2.5D storybook game sprite, soft painterly shading with crisp clean outlines, warm rim light, vibrant but gentle colours, child-friendly, centred, full body visible, isolated on a fully transparent background, no text, no letters, no ground, no cast shadow, no border."
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "L01",
+   "items": [
+    {
+     "id": "L01-001",
+     "text": "أَلِف"
+    },
+    {
+     "id": "L01-002",
+     "text": "بَاء"
+    },
+    {
+     "id": "L01-003",
+     "text": "تَاء"
+    },
+    {
+     "id": "L01-004",
+     "text": "ثَاء"
+    },
+    {
+     "id": "L01-005",
+     "text": "جِيم"
+    },
+    {
+     "id": "L01-006",
+     "text": "حَاء"
+    },
+    {
+     "id": "L01-007",
+     "text": "خَاء"
+    },
+    {
+     "id": "L01-008",
+     "text": "دَال"
+    },
+    {
+     "id": "L01-009",
+     "text": "ذَال"
+    },
+    {
+     "id": "L01-010",
+     "text": "رَاء"
+    },
+    {
+     "id": "L01-011",
+     "text": "زَاي"
+    },
+    {
+     "id": "L01-012",
+     "text": "سِين"
+    },
+    {
+     "id": "L01-013",
+     "text": "شِين"
+    },
+    {
+     "id": "L01-014",
+     "text": "صَاد"
+    },
+    {
+     "id": "L01-015",
+     "text": "ضَاد"
+    },
+    {
+     "id": "L01-016",
+     "text": "طَاء"
+    },
+    {
+     "id": "L01-017",
+     "text": "ظَاء"
+    },
+    {
+     "id": "L01-018",
+     "text": "عَيْن"
+    },
+    {
+     "id": "L01-019",
+     "text": "غَيْن"
+    },
+    {
+     "id": "L01-020",
+     "text": "فَاء"
+    },
+    {
+     "id": "L01-021",
+     "text": "قَاف"
+    },
+    {
+     "id": "L01-022",
+     "text": "كَاف"
+    },
+    {
+     "id": "L01-023",
+     "text": "لَام"
+    },
+    {
+     "id": "L01-024",
+     "text": "مِيم"
+    },
+    {
+     "id": "L01-025",
+     "text": "نُون"
+    },
+    {
+     "id": "L01-026",
+     "text": "هَاء"
+    },
+    {
+     "id": "L01-027",
+     "text": "وَاو"
+    },
+    {
+     "id": "L01-028",
+     "text": "لَام أَلِف"
+    },
+    {
+     "id": "L01-029",
+     "text": "هَمْزَة"
+    },
+    {
+     "id": "L01-030",
+     "text": "يَاء"
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "items": [
+    {
+     "id": "L02-001",
+     "text": "اَ"
+    },
+    {
+     "id": "L02-002",
+     "text": "بَ"
+    },
+    {
+     "id": "L02-003",
+     "text": "تَ"
+    },
+    {
+     "id": "L02-004",
+     "text": "ثَ"
+    },
+    {
+     "id": "L02-005",
+     "text": "جَ"
+    },
+    {
+     "id": "L02-006",
+     "text": "حَ"
+    },
+    {
+     "id": "L02-007",
+     "text": "خَ"
+    },
+    {
+     "id": "L02-008",
+     "text": "دَ"
+    },
+    {
+     "id": "L02-009",
+     "text": "ذَ"
+    },
+    {
+     "id": "L02-010",
+     "text": "رَ"
+    },
+    {
+     "id": "L02-011",
+     "text": "زَ"
+    },
+    {
+     "id": "L02-012",
+     "text": "سَ"
+    },
+    {
+     "id": "L02-013",
+     "text": "شَ"
+    },
+    {
+     "id": "L02-014",
+     "text": "صَ"
+    },
+    {
+     "id": "L02-015",
+     "text": "ضَ"
+    },
+    {
+     "id": "L02-016",
+     "text": "طَ"
+    },
+    {
+     "id": "L02-017",
+     "text": "ظَ"
+    },
+    {
+     "id": "L02-018",
+     "text": "عَ"
+    },
+    {
+     "id": "L02-019",
+     "text": "غَ"
+    },
+    {
+     "id": "L02-020",
+     "text": "فَ"
+    },
+    {
+     "id": "L02-021",
+     "text": "قَ"
+    },
+    {
+     "id": "L02-022",
+     "text": "كَ"
+    },
+    {
+     "id": "L02-023",
+     "text": "لَ"
+    },
+    {
+     "id": "L02-024",
+     "text": "مَ"
+    },
+    {
+     "id": "L02-025",
+     "text": "نَ"
+    },
+    {
+     "id": "L02-026",
+     "text": "هَ"
+    },
+    {
+     "id": "L02-027",
+     "text": "وَ"
+    },
+    {
+     "id": "L02-028",
+     "text": "لَا"
+    },
+    {
+     "id": "L02-029",
+     "text": "ءَ"
+    },
+    {
+     "id": "L02-030",
+     "text": "يَ"
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "items": [
+    {
+     "id": "L03-001",
+     "text": "اَ اِ اُ"
+    },
+    {
+     "id": "L03-002",
+     "text": "بَ بِ بُ"
+    },
+    {
+     "id": "L03-003",
+     "text": "تَ تِ تُ"
+    },
+    {
+     "id": "L03-004",
+     "text": "ثَ ثِ ثُ"
+    },
+    {
+     "id": "L03-005",
+     "text": "جَ جِ جُ"
+    },
+    {
+     "id": "L03-006",
+     "text": "حَ حِ حُ"
+    },
+    {
+     "id": "L03-007",
+     "text": "خَ خِ خُ"
+    },
+    {
+     "id": "L03-008",
+     "text": "دَ دِ دُ"
+    },
+    {
+     "id": "L03-009",
+     "text": "ذَ ذِ ذُ"
+    },
+    {
+     "id": "L03-010",
+     "text": "رَ رِ رُ"
+    },
+    {
+     "id": "L03-011",
+     "text": "زَ زِ زُ"
+    },
+    {
+     "id": "L03-012",
+     "text": "سَ سِ سُ"
+    },
+    {
+     "id": "L03-013",
+     "text": "شَ شِ شُ"
+    },
+    {
+     "id": "L03-014",
+     "text": "صَ صِ صُ"
+    },
+    {
+     "id": "L03-015",
+     "text": "ضَ ضِ ضُ"
+    },
+    {
+     "id": "L03-016",
+     "text": "طَ طِ طُ"
+    },
+    {
+     "id": "L03-017",
+     "text": "ظَ ظِ ظُ"
+    },
+    {
+     "id": "L03-018",
+     "text": "عَ عِ عُ"
+    },
+    {
+     "id": "L03-019",
+     "text": "غَ غِ غُ"
+    },
+    {
+     "id": "L03-020",
+     "text": "فَ فِ فُ"
+    },
+    {
+     "id": "L03-021",
+     "text": "قَ قِ قُ"
+    },
+    {
+     "id": "L03-022",
+     "text": "كَ كِ كُ"
+    },
+    {
+     "id": "L03-023",
+     "text": "لَ لِ لُ"
+    },
+    {
+     "id": "L03-024",
+     "text": "مَ مِ مُ"
+    },
+    {
+     "id": "L03-025",
+     "text": "نَ نِ نُ"
+    },
+    {
+     "id": "L03-026",
+     "text": "هَ هِ هُ"
+    },
+    {
+     "id": "L03-027",
+     "text": "وَ وِ وُ"
+    },
+    {
+     "id": "L03-028",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L03-029",
+     "text": "يَ يِ يُ"
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "items": [
+    {
+     "id": "L04-001",
+     "text": "اً اٍ اٌ"
+    },
+    {
+     "id": "L04-002",
+     "text": "بً بٍ بٌ"
+    },
+    {
+     "id": "L04-003",
+     "text": "تً تٍ تٌ"
+    },
+    {
+     "id": "L04-004",
+     "text": "ثً ثٍ ثٌ"
+    },
+    {
+     "id": "L04-005",
+     "text": "جً جٍ جٌ"
+    },
+    {
+     "id": "L04-006",
+     "text": "حً حٍ حٌ"
+    },
+    {
+     "id": "L04-007",
+     "text": "خً خٍ خٌ"
+    },
+    {
+     "id": "L04-008",
+     "text": "دً دٍ دٌ"
+    },
+    {
+     "id": "L04-009",
+     "text": "ذً ذٍ ذٌ"
+    },
+    {
+     "id": "L04-010",
+     "text": "رً رٍ رٌ"
+    },
+    {
+     "id": "L04-011",
+     "text": "زً زٍ زٌ"
+    },
+    {
+     "id": "L04-012",
+     "text": "سً سٍ سٌ"
+    },
+    {
+     "id": "L04-013",
+     "text": "شً شٍ شٌ"
+    },
+    {
+     "id": "L04-014",
+     "text": "صً صٍ صٌ"
+    },
+    {
+     "id": "L04-015",
+     "text": "ضً ضٍ ضٌ"
+    },
+    {
+     "id": "L04-016",
+     "text": "طً طٍ طٌ"
+    },
+    {
+     "id": "L04-017",
+     "text": "ظً ظٍ ظٌ"
+    },
+    {
+     "id": "L04-018",
+     "text": "عً عٍ عٌ"
+    },
+    {
+     "id": "L04-019",
+     "text": "غً غٍ غٌ"
+    },
+    {
+     "id": "L04-020",
+     "text": "فً فٍ فٌ"
+    },
+    {
+     "id": "L04-021",
+     "text": "قً قٍ قٌ"
+    },
+    {
+     "id": "L04-022",
+     "text": "كً كٍ كٌ"
+    },
+    {
+     "id": "L04-023",
+     "text": "لً لٍ لٌ"
+    },
+    {
+     "id": "L04-024",
+     "text": "مً مٍ مٌ"
+    },
+    {
+     "id": "L04-025",
+     "text": "نً نٍ نٌ"
+    },
+    {
+     "id": "L04-026",
+     "text": "وً وٍ وٌ"
+    },
+    {
+     "id": "L04-027",
+     "text": "هً هٍ هٌ"
+    },
+    {
+     "id": "L04-028",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L04-029",
+     "text": "يً يٍ يٌ"
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "items": [
+    {
+     "id": "L05-001",
+     "text": "اَلَّا"
+    },
+    {
+     "id": "L05-002",
+     "text": "بَلَّا"
+    },
+    {
+     "id": "L05-003",
+     "text": "تَلَّا"
+    },
+    {
+     "id": "L05-004",
+     "text": "ثَلَّا"
+    },
+    {
+     "id": "L05-005",
+     "text": "جَلَّا"
+    },
+    {
+     "id": "L05-006",
+     "text": "حَلَّا"
+    },
+    {
+     "id": "L05-007",
+     "text": "خَلَّا"
+    },
+    {
+     "id": "L05-008",
+     "text": "دَلَّا"
+    },
+    {
+     "id": "L05-009",
+     "text": "ذَلَّا"
+    },
+    {
+     "id": "L05-010",
+     "text": "رَلَّا"
+    },
+    {
+     "id": "L05-011",
+     "text": "زَلَّا"
+    },
+    {
+     "id": "L05-012",
+     "text": "سَلَّا"
+    },
+    {
+     "id": "L05-013",
+     "text": "شَلَّا"
+    },
+    {
+     "id": "L05-014",
+     "text": "صَلَّا"
+    },
+    {
+     "id": "L05-015",
+     "text": "ضَلَّا"
+    },
+    {
+     "id": "L05-016",
+     "text": "طَلَّا"
+    },
+    {
+     "id": "L05-017",
+     "text": "ظَلَّا"
+    },
+    {
+     "id": "L05-018",
+     "text": "عَلَّا"
+    },
+    {
+     "id": "L05-019",
+     "text": "غَلَّا"
+    },
+    {
+     "id": "L05-020",
+     "text": "فَلَّا"
+    },
+    {
+     "id": "L05-021",
+     "text": "قَلَّا"
+    },
+    {
+     "id": "L05-022",
+     "text": "كَلَّا"
+    },
+    {
+     "id": "L05-023",
+     "text": "لَلَّا"
+    },
+    {
+     "id": "L05-024",
+     "text": "مَلَّا"
+    },
+    {
+     "id": "L05-025",
+     "text": "نَلَّا"
+    },
+    {
+     "id": "L05-026",
+     "text": "وَلَّا"
+    },
+    {
+     "id": "L05-027",
+     "text": "هَلَّا"
+    },
+    {
+     "id": "L05-028",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L05-029",
+     "text": "يَلَّا"
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "items": [
+    {
+     "id": "L06-001",
+     "text": "اِنِّيْ"
+    },
+    {
+     "id": "L06-002",
+     "text": "بِنِّيْ"
+    },
+    {
+     "id": "L06-003",
+     "text": "تِنِّيْ"
+    },
+    {
+     "id": "L06-004",
+     "text": "ثِنِّيْ"
+    },
+    {
+     "id": "L06-005",
+     "text": "جِنِّيْ"
+    },
+    {
+     "id": "L06-006",
+     "text": "حِنِّيْ"
+    },
+    {
+     "id": "L06-007",
+     "text": "خِنِّيْ"
+    },
+    {
+     "id": "L06-008",
+     "text": "دِنِّيْ"
+    },
+    {
+     "id": "L06-009",
+     "text": "ذِنِّيْ"
+    },
+    {
+     "id": "L06-010",
+     "text": "رِنِّيْ"
+    },
+    {
+     "id": "L06-011",
+     "text": "زِنِّيْ"
+    },
+    {
+     "id": "L06-012",
+     "text": "سِنِّيْ"
+    },
+    {
+     "id": "L06-013",
+     "text": "شِنِّيْ"
+    },
+    {
+     "id": "L06-014",
+     "text": "صِنِّيْ"
+    },
+    {
+     "id": "L06-015",
+     "text": "ضِنِّيْ"
+    },
+    {
+     "id": "L06-016",
+     "text": "طِنِّيْ"
+    },
+    {
+     "id": "L06-017",
+     "text": "ظِنِّيْ"
+    },
+    {
+     "id": "L06-018",
+     "text": "عِنِّيْ"
+    },
+    {
+     "id": "L06-019",
+     "text": "غِنِّيْ"
+    },
+    {
+     "id": "L06-020",
+     "text": "فِنِّيْ"
+    },
+    {
+     "id": "L06-021",
+     "text": "قِنِّيْ"
+    },
+    {
+     "id": "L06-022",
+     "text": "كِنِّيْ"
+    },
+    {
+     "id": "L06-023",
+     "text": "لِنِّيْ"
+    },
+    {
+     "id": "L06-024",
+     "text": "مِنِّيْ"
+    },
+    {
+     "id": "L06-025",
+     "text": "نِنِّيْ"
+    },
+    {
+     "id": "L06-026",
+     "text": "وِنِّيْ"
+    },
+    {
+     "id": "L06-027",
+     "text": "هِنِّيْ"
+    },
+    {
+     "id": "L06-028",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L06-029",
+     "text": "يِنِّيْ"
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "items": [
+    {
+     "id": "L07-001",
+     "text": "آنَ"
+    },
+    {
+     "id": "L07-002",
+     "text": "اَوْنَ"
+    },
+    {
+     "id": "L07-003",
+     "text": "اُوْنَ"
+    },
+    {
+     "id": "L07-004",
+     "text": "اَيْنَ"
+    },
+    {
+     "id": "L07-005",
+     "text": "اِيْنَ"
+    },
+    {
+     "id": "L07-006",
+     "text": "آنُ"
+    },
+    {
+     "id": "L07-007",
+     "text": "بَانَ"
+    },
+    {
+     "id": "L07-008",
+     "text": "بَوْنَ"
+    },
+    {
+     "id": "L07-009",
+     "text": "بُوْنَ"
+    },
+    {
+     "id": "L07-010",
+     "text": "بَيْنَ"
+    },
+    {
+     "id": "L07-011",
+     "text": "بِيْنَ"
+    },
+    {
+     "id": "L07-012",
+     "text": "بَانُ"
+    },
+    {
+     "id": "L07-013",
+     "text": "تَانَ"
+    },
+    {
+     "id": "L07-014",
+     "text": "تَوْنَ"
+    },
+    {
+     "id": "L07-015",
+     "text": "تُوْنَ"
+    },
+    {
+     "id": "L07-016",
+     "text": "تَيْنَ"
+    },
+    {
+     "id": "L07-017",
+     "text": "تِيْنَ"
+    },
+    {
+     "id": "L07-018",
+     "text": "تَانُ"
+    },
+    {
+     "id": "L07-019",
+     "text": "ثَانَ"
+    },
+    {
+     "id": "L07-020",
+     "text": "ثَوْنَ"
+    },
+    {
+     "id": "L07-021",
+     "text": "ثُوْنَ"
+    },
+    {
+     "id": "L07-022",
+     "text": "ثَيْنَ"
+    },
+    {
+     "id": "L07-023",
+     "text": "ثِيْنَ"
+    },
+    {
+     "id": "L07-024",
+     "text": "ثَانُ"
+    },
+    {
+     "id": "L07-025",
+     "text": "جَانَ"
+    },
+    {
+     "id": "L07-026",
+     "text": "جَوْنَ"
+    },
+    {
+     "id": "L07-027",
+     "text": "جُوْنَ"
+    },
+    {
+     "id": "L07-028",
+     "text": "جَيْنَ"
+    },
+    {
+     "id": "L07-029",
+     "text": "جِيْنَ"
+    },
+    {
+     "id": "L07-030",
+     "text": "جَانُ"
+    },
+    {
+     "id": "L07-031",
+     "text": "حَانَ"
+    },
+    {
+     "id": "L07-032",
+     "text": "حَوْنَ"
+    },
+    {
+     "id": "L07-033",
+     "text": "حُوْنَ"
+    },
+    {
+     "id": "L07-034",
+     "text": "حَيْنَ"
+    },
+    {
+     "id": "L07-035",
+     "text": "حِيْنَ"
+    },
+    {
+     "id": "L07-036",
+     "text": "حَانُ"
+    },
+    {
+     "id": "L07-037",
+     "text": "خَانَ"
+    },
+    {
+     "id": "L07-038",
+     "text": "خَوْنَ"
+    },
+    {
+     "id": "L07-039",
+     "text": "خُوْنَ"
+    },
+    {
+     "id": "L07-040",
+     "text": "خَيْنَ"
+    },
+    {
+     "id": "L07-041",
+     "text": "خِيْنَ"
+    },
+    {
+     "id": "L07-042",
+     "text": "خَانُ"
+    },
+    {
+     "id": "L07-043",
+     "text": "دَانَ"
+    },
+    {
+     "id": "L07-044",
+     "text": "دَوْنَ"
+    },
+    {
+     "id": "L07-045",
+     "text": "دُوْنَ"
+    },
+    {
+     "id": "L07-046",
+     "text": "دَيْنَ"
+    },
+    {
+     "id": "L07-047",
+     "text": "دِيْنَ"
+    },
+    {
+     "id": "L07-048",
+     "text": "دَانُ"
+    },
+    {
+     "id": "L07-049",
+     "text": "ذَانَ"
+    },
+    {
+     "id": "L07-050",
+     "text": "ذَوْنَ"
+    },
+    {
+     "id": "L07-051",
+     "text": "ذُوْنَ"
+    },
+    {
+     "id": "L07-052",
+     "text": "ذَيْنَ"
+    },
+    {
+     "id": "L07-053",
+     "text": "ذِيْنَ"
+    },
+    {
+     "id": "L07-054",
+     "text": "ذَانُ"
+    },
+    {
+     "id": "L07-055",
+     "text": "رَانَ"
+    },
+    {
+     "id": "L07-056",
+     "text": "رَوْنَ"
+    },
+    {
+     "id": "L07-057",
+     "text": "رُوْنَ"
+    },
+    {
+     "id": "L07-058",
+     "text": "رَيْنَ"
+    },
+    {
+     "id": "L07-059",
+     "text": "رِيْنَ"
+    },
+    {
+     "id": "L07-060",
+     "text": "رَانُ"
+    },
+    {
+     "id": "L07-061",
+     "text": "زَانَ"
+    },
+    {
+     "id": "L07-062",
+     "text": "زَوْنَ"
+    },
+    {
+     "id": "L07-063",
+     "text": "زُوْنَ"
+    },
+    {
+     "id": "L07-064",
+     "text": "زَيْنَ"
+    },
+    {
+     "id": "L07-065",
+     "text": "زِيْنَ"
+    },
+    {
+     "id": "L07-066",
+     "text": "زَانُ"
+    },
+    {
+     "id": "L07-067",
+     "text": "سَانَ"
+    },
+    {
+     "id": "L07-068",
+     "text": "سَوْنَ"
+    },
+    {
+     "id": "L07-069",
+     "text": "سُوْنَ"
+    },
+    {
+     "id": "L07-070",
+     "text": "سَيْنَ"
+    },
+    {
+     "id": "L07-071",
+     "text": "سِيْنَ"
+    },
+    {
+     "id": "L07-072",
+     "text": "سَانُ"
+    },
+    {
+     "id": "L07-073",
+     "text": "شَانَ"
+    },
+    {
+     "id": "L07-074",
+     "text": "شَوْنَ"
+    },
+    {
+     "id": "L07-075",
+     "text": "شُوْنَ"
+    },
+    {
+     "id": "L07-076",
+     "text": "شَيْنَ"
+    },
+    {
+     "id": "L07-077",
+     "text": "شِيْنَ"
+    },
+    {
+     "id": "L07-078",
+     "text": "شَانُ"
+    },
+    {
+     "id": "L07-079",
+     "text": "صَانَ"
+    },
+    {
+     "id": "L07-080",
+     "text": "صَوْنَ"
+    },
+    {
+     "id": "L07-081",
+     "text": "صُوْنَ"
+    },
+    {
+     "id": "L07-082",
+     "text": "صَيْنَ"
+    },
+    {
+     "id": "L07-083",
+     "text": "صِيْنَ"
+    },
+    {
+     "id": "L07-084",
+     "text": "صَانُ"
+    },
+    {
+     "id": "L07-085",
+     "text": "ضَانَ"
+    },
+    {
+     "id": "L07-086",
+     "text": "ضَوْنَ"
+    },
+    {
+     "id": "L07-087",
+     "text": "ضُوْنَ"
+    },
+    {
+     "id": "L07-088",
+     "text": "ضَيْنَ"
+    },
+    {
+     "id": "L07-089",
+     "text": "ضِيْنَ"
+    },
+    {
+     "id": "L07-090",
+     "text": "ضَانُ"
+    },
+    {
+     "id": "L07-091",
+     "text": "طَانَ"
+    },
+    {
+     "id": "L07-092",
+     "text": "طَوْنَ"
+    },
+    {
+     "id": "L07-093",
+     "text": "طُوْنَ"
+    },
+    {
+     "id": "L07-094",
+     "text": "طَيْنَ"
+    },
+    {
+     "id": "L07-095",
+     "text": "طِيْنَ"
+    },
+    {
+     "id": "L07-096",
+     "text": "طَانُ"
+    },
+    {
+     "id": "L07-097",
+     "text": "ظَانَ"
+    },
+    {
+     "id": "L07-098",
+     "text": "ظَوْنَ"
+    },
+    {
+     "id": "L07-099",
+     "text": "ظُوْنَ"
+    },
+    {
+     "id": "L07-100",
+     "text": "ظَيْنَ"
+    },
+    {
+     "id": "L07-101",
+     "text": "ظِيْنَ"
+    },
+    {
+     "id": "L07-102",
+     "text": "ظَانُ"
+    },
+    {
+     "id": "L07-103",
+     "text": "عَانَ"
+    },
+    {
+     "id": "L07-104",
+     "text": "عَوْنَ"
+    },
+    {
+     "id": "L07-105",
+     "text": "عُوْنَ"
+    },
+    {
+     "id": "L07-106",
+     "text": "عَيْنَ"
+    },
+    {
+     "id": "L07-107",
+     "text": "عِيْنَ"
+    },
+    {
+     "id": "L07-108",
+     "text": "عَانُ"
+    },
+    {
+     "id": "L07-109",
+     "text": "غَانَ"
+    },
+    {
+     "id": "L07-110",
+     "text": "غَوْنَ"
+    },
+    {
+     "id": "L07-111",
+     "text": "غُوْنَ"
+    },
+    {
+     "id": "L07-112",
+     "text": "غَيْنَ"
+    },
+    {
+     "id": "L07-113",
+     "text": "غِيْنَ"
+    },
+    {
+     "id": "L07-114",
+     "text": "غَانُ"
+    },
+    {
+     "id": "L07-115",
+     "text": "فَانَ"
+    },
+    {
+     "id": "L07-116",
+     "text": "فَوْنَ"
+    },
+    {
+     "id": "L07-117",
+     "text": "فُوْنَ"
+    },
+    {
+     "id": "L07-118",
+     "text": "فَيْنَ"
+    },
+    {
+     "id": "L07-119",
+     "text": "فِيْنَ"
+    },
+    {
+     "id": "L07-120",
+     "text": "فَانُ"
+    },
+    {
+     "id": "L07-121",
+     "text": "قَانَ"
+    },
+    {
+     "id": "L07-122",
+     "text": "قَوْنَ"
+    },
+    {
+     "id": "L07-123",
+     "text": "قُوْنَ"
+    },
+    {
+     "id": "L07-124",
+     "text": "قَيْنَ"
+    },
+    {
+     "id": "L07-125",
+     "text": "قِيْنَ"
+    },
+    {
+     "id": "L07-126",
+     "text": "قَانُ"
+    },
+    {
+     "id": "L07-127",
+     "text": "كَانَ"
+    },
+    {
+     "id": "L07-128",
+     "text": "كَوْنَ"
+    },
+    {
+     "id": "L07-129",
+     "text": "كُوْنَ"
+    },
+    {
+     "id": "L07-130",
+     "text": "كَيْنَ"
+    },
+    {
+     "id": "L07-131",
+     "text": "كِيْنَ"
+    },
+    {
+     "id": "L07-132",
+     "text": "كَانُ"
+    },
+    {
+     "id": "L07-133",
+     "text": "لَانَ"
+    },
+    {
+     "id": "L07-134",
+     "text": "لَوْنَ"
+    },
+    {
+     "id": "L07-135",
+     "text": "لُوْنَ"
+    },
+    {
+     "id": "L07-136",
+     "text": "لَيْنَ"
+    },
+    {
+     "id": "L07-137",
+     "text": "لِيْنَ"
+    },
+    {
+     "id": "L07-138",
+     "text": "لَانُ"
+    },
+    {
+     "id": "L07-139",
+     "text": "مَانَ"
+    },
+    {
+     "id": "L07-140",
+     "text": "مَوْنَ"
+    },
+    {
+     "id": "L07-141",
+     "text": "مُوْنَ"
+    },
+    {
+     "id": "L07-142",
+     "text": "مَيْنَ"
+    },
+    {
+     "id": "L07-143",
+     "text": "مِيْنَ"
+    },
+    {
+     "id": "L07-144",
+     "text": "مَانُ"
+    },
+    {
+     "id": "L07-145",
+     "text": "نَانَ"
+    },
+    {
+     "id": "L07-146",
+     "text": "نَوْنَ"
+    },
+    {
+     "id": "L07-147",
+     "text": "نُوْنَ"
+    },
+    {
+     "id": "L07-148",
+     "text": "نَيْنَ"
+    },
+    {
+     "id": "L07-149",
+     "text": "نِيْنَ"
+    },
+    {
+     "id": "L07-150",
+     "text": "نَانُ"
+    },
+    {
+     "id": "L07-151",
+     "text": "وَانَ"
+    },
+    {
+     "id": "L07-152",
+     "text": "وَوْنَ"
+    },
+    {
+     "id": "L07-153",
+     "text": "وُوْنَ"
+    },
+    {
+     "id": "L07-154",
+     "text": "وَيْنَ"
+    },
+    {
+     "id": "L07-155",
+     "text": "وِيْنَ"
+    },
+    {
+     "id": "L07-156",
+     "text": "وَانُ"
+    },
+    {
+     "id": "L07-157",
+     "text": "هَانَ"
+    },
+    {
+     "id": "L07-158",
+     "text": "هَوْنَ"
+    },
+    {
+     "id": "L07-159",
+     "text": "هُوْنَ"
+    },
+    {
+     "id": "L07-160",
+     "text": "هَيْنَ"
+    },
+    {
+     "id": "L07-161",
+     "text": "هِيْنَ"
+    },
+    {
+     "id": "L07-162",
+     "text": "هَانُ"
+    },
+    {
+     "id": "L07-163",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L07-164",
+     "text": "يَانَ"
+    },
+    {
+     "id": "L07-165",
+     "text": "يَوْنَ"
+    },
+    {
+     "id": "L07-166",
+     "text": "يُوْنَ"
+    },
+    {
+     "id": "L07-167",
+     "text": "يَيْنَ"
+    },
+    {
+     "id": "L07-168",
+     "text": "يِيْنَ"
+    },
+    {
+     "id": "L07-169",
+     "text": "يَانُ"
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "items": [
+    {
+     "id": "L08-001",
+     "text": "آ"
+    },
+    {
+     "id": "L08-002",
+     "text": "بُوْ"
+    },
+    {
+     "id": "L08-003",
+     "text": "تَوْ"
+    },
+    {
+     "id": "L08-004",
+     "text": "ثِيْ"
+    },
+    {
+     "id": "L08-005",
+     "text": "جَيْ"
+    },
+    {
+     "id": "L08-006",
+     "text": "حَا"
+    },
+    {
+     "id": "L08-007",
+     "text": "خُوْ"
+    },
+    {
+     "id": "L08-008",
+     "text": "دَوْ"
+    },
+    {
+     "id": "L08-009",
+     "text": "ذِيْ"
+    },
+    {
+     "id": "L08-010",
+     "text": "رَيْ"
+    },
+    {
+     "id": "L08-011",
+     "text": "زَا"
+    },
+    {
+     "id": "L08-012",
+     "text": "سُوْ"
+    },
+    {
+     "id": "L08-013",
+     "text": "شَوْ"
+    },
+    {
+     "id": "L08-014",
+     "text": "صِيْ"
+    },
+    {
+     "id": "L08-015",
+     "text": "ضَيْ"
+    },
+    {
+     "id": "L08-016",
+     "text": "طَا"
+    },
+    {
+     "id": "L08-017",
+     "text": "ظُوْ"
+    },
+    {
+     "id": "L08-018",
+     "text": "عَوْ"
+    },
+    {
+     "id": "L08-019",
+     "text": "غِيْ"
+    },
+    {
+     "id": "L08-020",
+     "text": "فَيْ"
+    },
+    {
+     "id": "L08-021",
+     "text": "قَا"
+    },
+    {
+     "id": "L08-022",
+     "text": "كُوْ"
+    },
+    {
+     "id": "L08-023",
+     "text": "لَوْ"
+    },
+    {
+     "id": "L08-024",
+     "text": "مِيْ"
+    },
+    {
+     "id": "L08-025",
+     "text": "نَيْ"
+    },
+    {
+     "id": "L08-026",
+     "text": "وَا"
+    },
+    {
+     "id": "L08-027",
+     "text": "هُوْ"
+    },
+    {
+     "id": "L08-028",
+     "text": "هِيْ"
+    },
+    {
+     "id": "L08-029",
+     "text": "هٰٓؤُلَآءِ"
+    },
+    {
+     "id": "L08-030",
+     "text": "يِيْ"
+    },
+    {
+     "id": "L08-031",
+     "text": "مَلِكِ النَّاسِ"
+    },
+    {
+     "id": "L08-032",
+     "text": "اِلٰهِ النَّاسِ"
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "items": [
+    {
+     "id": "L09-001",
+     "text": "آنَكُمْ"
+    },
+    {
+     "id": "L09-002",
+     "text": "اَيْنَكُمْ"
+    },
+    {
+     "id": "L09-003",
+     "text": "اِيْنَكُمْ"
+    },
+    {
+     "id": "L09-004",
+     "text": "اَوْنَكُمْ"
+    },
+    {
+     "id": "L09-005",
+     "text": "اُوْنَكُمْ"
+    },
+    {
+     "id": "L09-006",
+     "text": "بَانَكُمْ"
+    },
+    {
+     "id": "L09-007",
+     "text": "بَيْنَكُمْ"
+    },
+    {
+     "id": "L09-008",
+     "text": "بِيْنَكُمْ"
+    },
+    {
+     "id": "L09-009",
+     "text": "بَوْنَكُمْ"
+    },
+    {
+     "id": "L09-010",
+     "text": "بُوْنَكُمْ"
+    },
+    {
+     "id": "L09-011",
+     "text": "تَانَكُمْ"
+    },
+    {
+     "id": "L09-012",
+     "text": "تَيْنَكُمْ"
+    },
+    {
+     "id": "L09-013",
+     "text": "تِيْنَكُمْ"
+    },
+    {
+     "id": "L09-014",
+     "text": "تَوْنَكُمْ"
+    },
+    {
+     "id": "L09-015",
+     "text": "تُوْنَكُمْ"
+    },
+    {
+     "id": "L09-016",
+     "text": "ثَانَكُمْ"
+    },
+    {
+     "id": "L09-017",
+     "text": "ثَيْنَكُمْ"
+    },
+    {
+     "id": "L09-018",
+     "text": "ثِيْنَكُمْ"
+    },
+    {
+     "id": "L09-019",
+     "text": "ثَوْنَكُمْ"
+    },
+    {
+     "id": "L09-020",
+     "text": "ثُوْنَكُمْ"
+    },
+    {
+     "id": "L09-021",
+     "text": "جَانَكُمْ"
+    },
+    {
+     "id": "L09-022",
+     "text": "جَيْنَكُمْ"
+    },
+    {
+     "id": "L09-023",
+     "text": "جِيْنَكُمْ"
+    },
+    {
+     "id": "L09-024",
+     "text": "جَوْنَكُمْ"
+    },
+    {
+     "id": "L09-025",
+     "text": "جُوْنَكُمْ"
+    },
+    {
+     "id": "L09-026",
+     "text": "حَانَكُمْ"
+    },
+    {
+     "id": "L09-027",
+     "text": "حَيْنَكُمْ"
+    },
+    {
+     "id": "L09-028",
+     "text": "حِيْنَكُمْ"
+    },
+    {
+     "id": "L09-029",
+     "text": "حَوْنَكُمْ"
+    },
+    {
+     "id": "L09-030",
+     "text": "حُوْنَكُمْ"
+    },
+    {
+     "id": "L09-031",
+     "text": "خَانَكُمْ"
+    },
+    {
+     "id": "L09-032",
+     "text": "خَيْنَكُمْ"
+    },
+    {
+     "id": "L09-033",
+     "text": "خِيْنَكُمْ"
+    },
+    {
+     "id": "L09-034",
+     "text": "خَوْنَكُمْ"
+    },
+    {
+     "id": "L09-035",
+     "text": "خُوْنَكُمْ"
+    },
+    {
+     "id": "L09-036",
+     "text": "دَانَكُمْ"
+    },
+    {
+     "id": "L09-037",
+     "text": "دَيْنَكُمْ"
+    },
+    {
+     "id": "L09-038",
+     "text": "دِيْنَكُمْ"
+    },
+    {
+     "id": "L09-039",
+     "text": "دَوْنَكُمْ"
+    },
+    {
+     "id": "L09-040",
+     "text": "دُوْنَكُمْ"
+    },
+    {
+     "id": "L09-041",
+     "text": "ذَانَكُمْ"
+    },
+    {
+     "id": "L09-042",
+     "text": "ذَيْنَكُمْ"
+    },
+    {
+     "id": "L09-043",
+     "text": "ذِيْنَكُمْ"
+    },
+    {
+     "id": "L09-044",
+     "text": "ذَوْنَكُمْ"
+    },
+    {
+     "id": "L09-045",
+     "text": "ذُوْنَكُمْ"
+    },
+    {
+     "id": "L09-046",
+     "text": "رَانَكُمْ"
+    },
+    {
+     "id": "L09-047",
+     "text": "رَيْنَكُمْ"
+    },
+    {
+     "id": "L09-048",
+     "text": "رِيْنَكُمْ"
+    },
+    {
+     "id": "L09-049",
+     "text": "رَوْنَكُمْ"
+    },
+    {
+     "id": "L09-050",
+     "text": "رُوْنَكُمْ"
+    },
+    {
+     "id": "L09-051",
+     "text": "زَانَكُمْ"
+    },
+    {
+     "id": "L09-052",
+     "text": "زَيْنَكُمْ"
+    },
+    {
+     "id": "L09-053",
+     "text": "زِيْنَكُمْ"
+    },
+    {
+     "id": "L09-054",
+     "text": "زَوْنَكُمْ"
+    },
+    {
+     "id": "L09-055",
+     "text": "زُوْنَكُمْ"
+    },
+    {
+     "id": "L09-056",
+     "text": "سَانَكُمْ"
+    },
+    {
+     "id": "L09-057",
+     "text": "سَيْنَكُمْ"
+    },
+    {
+     "id": "L09-058",
+     "text": "سِيْنَكُمْ"
+    },
+    {
+     "id": "L09-059",
+     "text": "سَوْنَكُمْ"
+    },
+    {
+     "id": "L09-060",
+     "text": "سُوْنَكُمْ"
+    },
+    {
+     "id": "L09-061",
+     "text": "شَانَكُمْ"
+    },
+    {
+     "id": "L09-062",
+     "text": "شَيْنَكُمْ"
+    },
+    {
+     "id": "L09-063",
+     "text": "شِيْنَكُمْ"
+    },
+    {
+     "id": "L09-064",
+     "text": "شَوْنَكُمْ"
+    },
+    {
+     "id": "L09-065",
+     "text": "شُوْنَكُمْ"
+    },
+    {
+     "id": "L09-066",
+     "text": "صَانَكُمْ"
+    },
+    {
+     "id": "L09-067",
+     "text": "صَيْنَكُمْ"
+    },
+    {
+     "id": "L09-068",
+     "text": "صِيْنَكُمْ"
+    },
+    {
+     "id": "L09-069",
+     "text": "صَوْنَكُمْ"
+    },
+    {
+     "id": "L09-070",
+     "text": "صُوْنَكُمْ"
+    },
+    {
+     "id": "L09-071",
+     "text": "ضَانَكُمْ"
+    },
+    {
+     "id": "L09-072",
+     "text": "ضَيْنَكُمْ"
+    },
+    {
+     "id": "L09-073",
+     "text": "ضِيْنَكُمْ"
+    },
+    {
+     "id": "L09-074",
+     "text": "ضَوْنَكُمْ"
+    },
+    {
+     "id": "L09-075",
+     "text": "ضُوْنَكُمْ"
+    },
+    {
+     "id": "L09-076",
+     "text": "طَانَكُمْ"
+    },
+    {
+     "id": "L09-077",
+     "text": "طَيْنَكُمْ"
+    },
+    {
+     "id": "L09-078",
+     "text": "طِيْنَكُمْ"
+    },
+    {
+     "id": "L09-079",
+     "text": "طَوْنَكُمْ"
+    },
+    {
+     "id": "L09-080",
+     "text": "طُوْنَكُمْ"
+    },
+    {
+     "id": "L09-081",
+     "text": "ظَانَكُمْ"
+    },
+    {
+     "id": "L09-082",
+     "text": "ظَيْنَكُمْ"
+    },
+    {
+     "id": "L09-083",
+     "text": "ظِيْنَكُمْ"
+    },
+    {
+     "id": "L09-084",
+     "text": "ظَوْنَكُمْ"
+    },
+    {
+     "id": "L09-085",
+     "text": "ظُوْنَكُمْ"
+    },
+    {
+     "id": "L09-086",
+     "text": "عَانَكُمْ"
+    },
+    {
+     "id": "L09-087",
+     "text": "عَيْنَكُمْ"
+    },
+    {
+     "id": "L09-088",
+     "text": "عِيْنَكُمْ"
+    },
+    {
+     "id": "L09-089",
+     "text": "عَوْنَكُمْ"
+    },
+    {
+     "id": "L09-090",
+     "text": "عُوْنَكُمْ"
+    },
+    {
+     "id": "L09-091",
+     "text": "غَانَكُمْ"
+    },
+    {
+     "id": "L09-092",
+     "text": "غَيْنَكُمْ"
+    },
+    {
+     "id": "L09-093",
+     "text": "غِيْنَكُمْ"
+    },
+    {
+     "id": "L09-094",
+     "text": "غَوْنَكُمْ"
+    },
+    {
+     "id": "L09-095",
+     "text": "غُوْنَكُمْ"
+    },
+    {
+     "id": "L09-096",
+     "text": "فَانَكُمْ"
+    },
+    {
+     "id": "L09-097",
+     "text": "فَيْنَكُمْ"
+    },
+    {
+     "id": "L09-098",
+     "text": "فِيْنَكُمْ"
+    },
+    {
+     "id": "L09-099",
+     "text": "فَوْنَكُمْ"
+    },
+    {
+     "id": "L09-100",
+     "text": "فُوْنَكُمْ"
+    },
+    {
+     "id": "L09-101",
+     "text": "قَانَكُمْ"
+    },
+    {
+     "id": "L09-102",
+     "text": "قَيْنَكُمْ"
+    },
+    {
+     "id": "L09-103",
+     "text": "قِيْنَكُمْ"
+    },
+    {
+     "id": "L09-104",
+     "text": "قَوْنَكُمْ"
+    },
+    {
+     "id": "L09-105",
+     "text": "قُوْنَكُمْ"
+    },
+    {
+     "id": "L09-106",
+     "text": "كَانَكُمْ"
+    },
+    {
+     "id": "L09-107",
+     "text": "كَيْنَكُمْ"
+    },
+    {
+     "id": "L09-108",
+     "text": "كِيْنَكُمْ"
+    },
+    {
+     "id": "L09-109",
+     "text": "كَوْنَكُمْ"
+    },
+    {
+     "id": "L09-110",
+     "text": "كُوْنَكُمْ"
+    },
+    {
+     "id": "L09-111",
+     "text": "لَانَكُمْ"
+    },
+    {
+     "id": "L09-112",
+     "text": "لَيْنَكُمْ"
+    },
+    {
+     "id": "L09-113",
+     "text": "لِيْنَكُمْ"
+    },
+    {
+     "id": "L09-114",
+     "text": "لَوْنَكُمْ"
+    },
+    {
+     "id": "L09-115",
+     "text": "لُوْنَكُمْ"
+    },
+    {
+     "id": "L09-116",
+     "text": "مَانَكُمْ"
+    },
+    {
+     "id": "L09-117",
+     "text": "مَيْنَكُمْ"
+    },
+    {
+     "id": "L09-118",
+     "text": "مِيْنَكُمْ"
+    },
+    {
+     "id": "L09-119",
+     "text": "مَوْنَكُمْ"
+    },
+    {
+     "id": "L09-120",
+     "text": "مُوْنَكُمْ"
+    },
+    {
+     "id": "L09-121",
+     "text": "نَانَكُمْ"
+    },
+    {
+     "id": "L09-122",
+     "text": "نَيْنَكُمْ"
+    },
+    {
+     "id": "L09-123",
+     "text": "نِيْنَكُمْ"
+    },
+    {
+     "id": "L09-124",
+     "text": "نَوْنَكُمْ"
+    },
+    {
+     "id": "L09-125",
+     "text": "نُوْنَكُمْ"
+    },
+    {
+     "id": "L09-126",
+     "text": "وَانَكُمْ"
+    },
+    {
+     "id": "L09-127",
+     "text": "وَيْنَكُمْ"
+    },
+    {
+     "id": "L09-128",
+     "text": "وِيْنَكُمْ"
+    },
+    {
+     "id": "L09-129",
+     "text": "وَوْنَكُمْ"
+    },
+    {
+     "id": "L09-130",
+     "text": "وُوْنَكُمْ"
+    },
+    {
+     "id": "L09-131",
+     "text": "هَانَكُمْ"
+    },
+    {
+     "id": "L09-132",
+     "text": "هَيْنَكُمْ"
+    },
+    {
+     "id": "L09-133",
+     "text": "هِيْنَكُمْ"
+    },
+    {
+     "id": "L09-134",
+     "text": "هَوْنَكُمْ"
+    },
+    {
+     "id": "L09-135",
+     "text": "هُوْنَكُمْ"
+    },
+    {
+     "id": "L09-136",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L09-137",
+     "text": "يَانَكُمْ"
+    },
+    {
+     "id": "L09-138",
+     "text": "يَيْنَكُمْ"
+    },
+    {
+     "id": "L09-139",
+     "text": "يِيْنَكُمْ"
+    },
+    {
+     "id": "L09-140",
+     "text": "يَوْنَكُمْ"
+    },
+    {
+     "id": "L09-141",
+     "text": "يُوْنَكُمْ"
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "items": [
+    {
+     "id": "L10-001",
+     "text": "اَانَّ"
+    },
+    {
+     "id": "L10-002",
+     "text": "بِيْنَّ"
+    },
+    {
+     "id": "L10-003",
+     "text": "تُوْنَّ"
+    },
+    {
+     "id": "L10-004",
+     "text": "ثَانَّ"
+    },
+    {
+     "id": "L10-005",
+     "text": "جِيْنَّ"
+    },
+    {
+     "id": "L10-006",
+     "text": "حُوْنَّ"
+    },
+    {
+     "id": "L10-007",
+     "text": "خَانَّ"
+    },
+    {
+     "id": "L10-008",
+     "text": "دِيْنَّ"
+    },
+    {
+     "id": "L10-009",
+     "text": "ذُوْنَّ"
+    },
+    {
+     "id": "L10-010",
+     "text": "رَانَّ"
+    },
+    {
+     "id": "L10-011",
+     "text": "زِيْنَّ"
+    },
+    {
+     "id": "L10-012",
+     "text": "سُوْنَّ"
+    },
+    {
+     "id": "L10-013",
+     "text": "شَانَّ"
+    },
+    {
+     "id": "L10-014",
+     "text": "صِيْنَّ"
+    },
+    {
+     "id": "L10-015",
+     "text": "ضُوْنَّ"
+    },
+    {
+     "id": "L10-016",
+     "text": "طَانَّ"
+    },
+    {
+     "id": "L10-017",
+     "text": "ظِيْنَّ"
+    },
+    {
+     "id": "L10-018",
+     "text": "عُوْنَّ"
+    },
+    {
+     "id": "L10-019",
+     "text": "غَانَّ"
+    },
+    {
+     "id": "L10-020",
+     "text": "فِيْنَّ"
+    },
+    {
+     "id": "L10-021",
+     "text": "قُوْنَّ"
+    },
+    {
+     "id": "L10-022",
+     "text": "كَانَّ"
+    },
+    {
+     "id": "L10-023",
+     "text": "لِيْنَّ"
+    },
+    {
+     "id": "L10-024",
+     "text": "مُوْنَّ"
+    },
+    {
+     "id": "L10-025",
+     "text": "نَانَّ"
+    },
+    {
+     "id": "L10-026",
+     "text": "وِيْنَّ"
+    },
+    {
+     "id": "L10-027",
+     "text": "هُوْنَّ"
+    },
+    {
+     "id": "L10-028",
+     "text": "لَام أَلِف، هَمْزَة"
+    },
+    {
+     "id": "L10-029",
+     "text": "يُوْنَّ"
+    },
+    {
+     "id": "L10-030",
+     "text": "مِنْ شَرِّ الْوَسْوَاسِ"
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "items": [
+    {
+     "id": "L11-001",
+     "text": "بَاعَ"
+    },
+    {
+     "id": "L11-002",
+     "text": "صَامَ"
+    },
+    {
+     "id": "L11-003",
+     "text": "عَادَ"
+    },
+    {
+     "id": "L11-004",
+     "text": "سَارَ"
+    },
+    {
+     "id": "L11-005",
+     "text": "جَاعَ"
+    },
+    {
+     "id": "L11-006",
+     "text": "فَازَ"
+    },
+    {
+     "id": "L11-007",
+     "text": "قَامَ"
+    },
+    {
+     "id": "L11-008",
+     "text": "سَادَ"
+    },
+    {
+     "id": "L11-009",
+     "text": "يَصُوْنُ"
+    },
+    {
+     "id": "L11-010",
+     "text": "يَقُوْمُ"
+    },
+    {
+     "id": "L11-011",
+     "text": "يَثُوْبُ"
+    },
+    {
+     "id": "L11-012",
+     "text": "يَعُوْلُ"
+    },
+    {
+     "id": "L11-013",
+     "text": "يَدُوْمُ"
+    },
+    {
+     "id": "L11-014",
+     "text": "يَعُوْدُ"
+    },
+    {
+     "id": "L11-015",
+     "text": "يَجُوْزُ"
+    },
+    {
+     "id": "L11-016",
+     "text": "يَلُوْمُ"
+    },
+    {
+     "id": "L11-017",
+     "text": "يَفُوْزُ"
+    },
+    {
+     "id": "L11-018",
+     "text": "قِيْلَ"
+    },
+    {
+     "id": "L11-019",
+     "text": "بِيْعَ"
+    },
+    {
+     "id": "L11-020",
+     "text": "سِيْقَ"
+    },
+    {
+     "id": "L11-021",
+     "text": "زِيْدَ"
+    },
+    {
+     "id": "L11-022",
+     "text": "عِيْلَ"
+    },
+    {
+     "id": "L11-023",
+     "text": "زِيْغَ"
+    },
+    {
+     "id": "L11-024",
+     "text": "شِيْدَ"
+    },
+    {
+     "id": "L11-025",
+     "text": "نِيْطَ"
+    },
+    {
+     "id": "L11-026",
+     "text": "مَا نَقَصَ مَالٌ مِّنْ صَدَقَةٍ"
+    },
+    {
+     "id": "L11-027",
+     "text": "اَلصَّبْرُ مِفْتَاحُ الْفَرَجِ"
+    },
+    {
+     "id": "L11-028",
+     "text": "وَقِيْلَ ادْخُلُوا الْجَنَّةَ"
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "items": [
+    {
+     "id": "L12-001",
+     "text": "كَلَّمَ"
+    },
+    {
+     "id": "L12-002",
+     "text": "صَفَّقَ"
+    },
+    {
+     "id": "L12-003",
+     "text": "لَطَّفَ"
+    },
+    {
+     "id": "L12-004",
+     "text": "عَرَّبَ"
+    },
+    {
+     "id": "L12-005",
+     "text": "هَدَّمَ"
+    },
+    {
+     "id": "L12-006",
+     "text": "رَتَّبَ"
+    },
+    {
+     "id": "L12-007",
+     "text": "نَظَّفَ"
+    },
+    {
+     "id": "L12-008",
+     "text": "مَهَّدَ"
+    },
+    {
+     "id": "L12-009",
+     "text": "يَرُشُّ"
+    },
+    {
+     "id": "L12-010",
+     "text": "يَعُدُّ"
+    },
+    {
+     "id": "L12-011",
+     "text": "يَلِبُّ"
+    },
+    {
+     "id": "L12-012",
+     "text": "يَحِلُّ"
+    },
+    {
+     "id": "L12-013",
+     "text": "يَحِجُّ"
+    },
+    {
+     "id": "L12-014",
+     "text": "يَكِنُّ"
+    },
+    {
+     "id": "L12-015",
+     "text": "يَوَدُّ"
+    },
+    {
+     "id": "L12-016",
+     "text": "يَلُفُّ"
+    },
+    {
+     "id": "L12-017",
+     "text": "عَبِّرْ"
+    },
+    {
+     "id": "L12-018",
+     "text": "نَظِّفْ"
+    },
+    {
+     "id": "L12-019",
+     "text": "رَتِّبْ"
+    },
+    {
+     "id": "L12-020",
+     "text": "قَدِّمْ"
+    },
+    {
+     "id": "L12-021",
+     "text": "طَهِّرْ"
+    },
+    {
+     "id": "L12-022",
+     "text": "سَهِّلْ"
+    },
+    {
+     "id": "L12-023",
+     "text": "عَظِّمْ"
+    },
+    {
+     "id": "L12-024",
+     "text": "رَكِّبْ"
+    },
+    {
+     "id": "L12-025",
+     "text": "اَلتِّلْمِيْذُ الْمُهَذَّبُ"
+    },
+    {
+     "id": "L12-026",
+     "text": "يُنَظِّفُ وَجْهَهٗ"
+    },
+    {
+     "id": "L12-027",
+     "text": "وَيُقَلِّمُ اَظَافِرَهٗ"
+    },
+    {
+     "id": "L12-028",
+     "text": "وَيُرَتِّبُ كُتُبَهٗ"
+    },
+    {
+     "id": "L12-029",
+     "text": "وَيُصَلِّيْ فَرْضَهٗ"
+    },
+    {
+     "id": "L12-030",
+     "text": "وَيُطِيْعُ وَالِدَيْهِ"
+    },
+    {
+     "id": "L12-031",
+     "text": "وَيَعْبُدُ رَبَّهٗ"
+    },
+    {
+     "id": "L12-032",
+     "text": "وَيَحْمَدُ خَالِقَهٗ"
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "items": [
+    {
+     "id": "L13-001",
+     "text": "ذَاكُنَّ"
+    },
+    {
+     "id": "L13-002",
+     "text": "فَذٰلِكُنَّ"
+    },
+    {
+     "id": "L13-003",
+     "text": "مَنْ ذَا الَّذِيْ"
+    },
+    {
+     "id": "L13-004",
+     "text": "يَشْفَعُ عِنْدَهٗٓ"
+    },
+    {
+     "id": "L13-005",
+     "text": "اِلَّا بِاِذْنِهٖ"
+    },
+    {
+     "id": "L13-006",
+     "text": "وَالّٰٓئِيْ"
+    },
+    {
+     "id": "L13-007",
+     "text": "قَالَ"
+    },
+    {
+     "id": "L13-008",
+     "text": "قَالُوْا"
+    },
+    {
+     "id": "L13-009",
+     "text": "قَالَتْ"
+    },
+    {
+     "id": "L13-010",
+     "text": "لَسْتَ عَلَيْهِمْ"
+    },
+    {
+     "id": "L13-011",
+     "text": "اٰمَنْتُ بِاللّٰهِ"
+    },
+    {
+     "id": "L13-012",
+     "text": "كَمَا هُوَ بِاَسْمَآئِهٖ وَصِفَاتِهٖ"
+    },
+    {
+     "id": "L13-013",
+     "text": "وَقَبِلْتُ جَمِيْعَ اَحْكَامِهٖ وَاَرْكَانِهٖ"
+    },
+    {
+     "id": "L13-014",
+     "text": "اٰمَنْتُ بِاللّٰهِ"
+    },
+    {
+     "id": "L13-015",
+     "text": "وَمَلٰٓئِكَتِهٖ وَكُتُبِهٖ وَرُسُلِهٖ"
+    },
+    {
+     "id": "L13-016",
+     "text": "وَالْيَوْمِ الْاٰخِرِ"
+    },
+    {
+     "id": "L13-017",
+     "text": "وَالْقَدْرِ خَيْرِهٖ وَشَرِّهٖ مِنَ اللّٰهِ تَعَالٰى"
+    },
+    {
+     "id": "L13-018",
+     "text": "وَالْبَعْثِ بَعْدَ الْمَوْتِ حَقٌّ"
+    },
+    {
+     "id": "L13-019",
+     "text": "لَآ اِلٰهَ اِلَّا اللّٰهُ"
+    },
+    {
+     "id": "L13-020",
+     "text": "مُحَمَّدٌ رَّسُوْلُ اللّٰهِ"
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "items": [
+    {
+     "id": "L14-001",
+     "text": "اِنَّآ اَوْحَيْنَآ اِلَيْكَ"
+    },
+    {
+     "id": "L14-002",
+     "text": "كَمَآ اَوْحَيْنَآ اِلٰى نُوْحٍ"
+    },
+    {
+     "id": "L14-003",
+     "text": "وَّالنَّبِيّٖنَ مِنْۢ بَعْدِهٖ"
+    },
+    {
+     "id": "L14-004",
+     "text": "وَاَوْحَيْنَآ اِلٰٓى اِبْرٰهِيْمَ"
+    },
+    {
+     "id": "L14-005",
+     "text": "وَاِسْمٰعِيْلَ وَاِسْحٰقَ"
+    },
+    {
+     "id": "L14-006",
+     "text": "وَيَعْقُوْبَ وَالْاَسْبَاطِ"
+    },
+    {
+     "id": "L14-007",
+     "text": "وَعِيْسٰى وَاَيُّوْبَ"
+    },
+    {
+     "id": "L14-008",
+     "text": "وَيُوْنُسَ وَهٰرُوْنَ وَسُلَيْمٰنَ"
+    },
+    {
+     "id": "L14-009",
+     "text": "وَاٰتَيْنَا دَاوٗدَ زَبُوْرًا"
+    },
+    {
+     "id": "L14-010",
+     "text": "وَرُسُلًا قَدْ قَصَصْنٰهُمْ عَلَيْكَ"
+    },
+    {
+     "id": "L14-011",
+     "text": "اِنَّهٗ"
+    },
+    {
+     "id": "L14-012",
+     "text": "اِنَّهُمَا"
+    },
+    {
+     "id": "L14-013",
+     "text": "اِنَّهُمْ"
+    },
+    {
+     "id": "L14-014",
+     "text": "اِنَّهَا"
+    },
+    {
+     "id": "L14-015",
+     "text": "اِنَّهُنَّ"
+    },
+    {
+     "id": "L14-016",
+     "text": "اِنَّكَ"
+    },
+    {
+     "id": "L14-017",
+     "text": "اِنَّكُمَا"
+    },
+    {
+     "id": "L14-018",
+     "text": "اِنَّكُمْ"
+    },
+    {
+     "id": "L14-019",
+     "text": "اِنَّكِ"
+    },
+    {
+     "id": "L14-020",
+     "text": "اِنَّكُمَا"
+    },
+    {
+     "id": "L14-021",
+     "text": "اِنَّكُنَّ"
+    },
+    {
+     "id": "L14-022",
+     "text": "اِنِّيْ"
+    },
+    {
+     "id": "L14-023",
+     "text": "اَنَا"
+    },
+    {
+     "id": "L14-024",
+     "text": "اُولٰٓئِكَ"
+    },
+    {
+     "id": "L14-025",
+     "text": "اُولٰٓئِكُمَا"
+    },
+    {
+     "id": "L14-026",
+     "text": "اُولٰٓئِكُمْ"
+    },
+    {
+     "id": "L14-027",
+     "text": "جَعَلْنَا"
+    },
+    {
+     "id": "L14-028",
+     "text": "اِفْعَلُوْا"
+    },
+    {
+     "id": "L14-029",
+     "text": "اِحْفَظُوْا"
+    },
+    {
+     "id": "L14-030",
+     "text": "وَاَطِيْعُوْا"
+    },
+    {
+     "id": "L14-031",
+     "text": "اُقْتُلُوْا"
+    },
+    {
+     "id": "L14-032",
+     "text": "اُنْصُرُوْا"
+    },
+    {
+     "id": "L14-033",
+     "text": "اَنْصِتُوْا"
+    },
+    {
+     "id": "L14-034",
+     "text": "وَاسْمَعُوْا"
+    },
+    {
+     "id": "L14-035",
+     "text": "وَاتْرُكُوا الْمُشْرِكِيْنَ"
+    },
+    {
+     "id": "L14-036",
+     "text": "فِيْ نَارِ جَهَنَّمَ"
+    },
+    {
+     "id": "L14-037",
+     "text": "خَالِدُوْنَ"
+    },
+    {
+     "id": "L14-038",
+     "text": "وَخَالِدِيْنَ"
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "items": [
+    {
+     "id": "L15-001",
+     "text": "لَا تَقْنَطُوْا"
+    },
+    {
+     "id": "L15-002",
+     "text": "مِنْ رَّحْمَةِ اللّٰهِ"
+    },
+    {
+     "id": "L15-003",
+     "text": "مِنَ الْعَابِدِيْنَ"
+    },
+    {
+     "id": "L15-004",
+     "text": "اِسْتَحْفِظُوْا"
+    },
+    {
+     "id": "L15-005",
+     "text": "اَدْيَانَكُمْ"
+    },
+    {
+     "id": "L15-006",
+     "text": "يَسْتَبْشِرُوْنَ"
+    },
+    {
+     "id": "L15-007",
+     "text": "اِنَّ رَبَّكُمْ"
+    },
+    {
+     "id": "L15-008",
+     "text": "اِسْتَغْفِرُوْا"
+    },
+    {
+     "id": "L15-009",
+     "text": "قَبْلَكُمْ"
+    },
+    {
+     "id": "L15-010",
+     "text": "اِسْتَنْصِرُوْا"
+    },
+    {
+     "id": "L15-011",
+     "text": "اِسْتَطْعِمُوْا"
+    },
+    {
+     "id": "L15-012",
+     "text": "سَتُغْلَبُوْنَ"
+    },
+    {
+     "id": "L15-013",
+     "text": "اِنْ كُنْتُمْ"
+    },
+    {
+     "id": "L15-014",
+     "text": "ظَاهِرِيْنَ"
+    },
+    {
+     "id": "L15-015",
+     "text": "اَلتَّوَاضُعُ مَعَ الْمُتَوَاضِعِيْنَ"
+    },
+    {
+     "id": "L15-016",
+     "text": "وَالتَّكَبُّرُ مَعَ الْمُتَكَبِّرِيْنَ"
+    },
+    {
+     "id": "L15-017",
+     "text": "اَلْعِلْمُ حَسَنٌ"
+    },
+    {
+     "id": "L15-018",
+     "text": "وَالْجَهْلُ قُبْحٌ"
+    },
+    {
+     "id": "L15-019",
+     "text": "اَلذِّكْرُ نُوْرٌ"
+    },
+    {
+     "id": "L15-020",
+     "text": "وَالْغَفْلَةُ ظُلُمَاتٌ"
+    },
+    {
+     "id": "L15-021",
+     "text": "وَاللّٰهُ اَعْلَمُ بِالصَّوَابِ"
+    },
+    {
+     "id": "L15-022",
+     "text": "وَتَمَّتْ كَلِمَتُ رَبِّكَ صِدْقًا"
+    },
+    {
+     "id": "L15-023",
+     "text": "وَّعَدْلًا لَّا مُبَدِّلَ لِكَلِمٰتِهٖ"
+    },
+    {
+     "id": "L15-024",
+     "text": "وَهُوَ السَّمِيْعُ الْعَلِيْمُ"
+    },
+    {
+     "id": "L15-025",
+     "text": "سُبْحٰنَ رَبِّكَ رَبِّ الْعِزَّةِ"
+    },
+    {
+     "id": "L15-026",
+     "text": "عَمَّا يَصِفُوْنَ"
+    },
+    {
+     "id": "L15-027",
+     "text": "وَسَلٰمٌ عَلَى الْمُرْسَلِيْنَ"
+    },
+    {
+     "id": "L15-028",
+     "text": "وَالْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ"
+    },
+    {
+     "id": "L15-029",
+     "text": "تَمَّتْ"
+    },
+    {
+     "id": "L15-030",
+     "text": "اَبْجَدْ"
+    },
+    {
+     "id": "L15-031",
+     "text": "هَوَّزْ"
+    },
+    {
+     "id": "L15-032",
+     "text": "حُطِّيْ"
+    },
+    {
+     "id": "L15-033",
+     "text": "كَلِمَنْ"
+    },
+    {
+     "id": "L15-034",
+     "text": "سَعْفَصْ"
+    },
+    {
+     "id": "L15-035",
+     "text": "قَرَشَتْ"
+    },
+    {
+     "id": "L15-036",
+     "text": "ثَخَّذْ"
+    },
+    {
+     "id": "L15-037",
+     "text": "ضَظَّغْ"
+    },
+    {
+     "id": "L15-038",
+     "text": "تَمَّتِ الْقَاعِدَةُ الْبَغْدَادِيَّةُ"
+    }
+   ]
+  }
+ ],
+ "sfx": {
+  "correct": "Bright, warm marimba chime arpeggio, three rising notes, cheerful success sound for a children’s game, 1 second",
+  "retry": "Soft gentle wooden two-tone \"boop\" with a kind encouraging lilt, not harsh, children’s game, under 1 second",
+  "whoosh": "Quick airy whoosh, swoosh of a jump through the air, clean, 0.5 seconds",
+  "fanfare": "Short magical orchestral fanfare with harp glissando, triumphant but gentle, children’s game level-up, 2 seconds",
+  "shatter": "Magical glass barrier shattering into sparkles, bright, not scary, 1 second",
+  "splash": "Playful water splash, small wave, 0.8 seconds",
+  "coin": "Sparkly coins tumbling out of a treasure chest, cheerful, 1 second",
+  "pop": "Tiny soft bubble pop, UI tap sound, 0.2 seconds",
+  "land": "Soft cartoon landing thump on sand with a little dust puff, 0.3 seconds"
+ }
+}

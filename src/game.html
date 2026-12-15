@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="{{THEME_COLOR}}">
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>{{TITLE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap">
+{{EMBEDDED_FONTS}}
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<div id="app" class="booting">
+  <!-- ============================== HUD -->
+  <header class="hud">
+    <a class="hud-btn home" href="index.html" title="Back to the home page" aria-label="Back to the home page">⌂</a>
+    <div class="hud-title">
+      <div class="hud-lesson"><span class="num" id="hudNum"></span><span id="hudTitle"></span></div>
+      <div class="hud-sub"><span id="hudLearner"></span><span class="dot">•</span><span id="hudBiome"></span></div>
+    </div>
+    <div class="hud-stats">
+      <div class="chip stars" title="Stars earned"><span>⭐</span><b id="hudStars">0</b></div>
+      <div class="chip streak" id="streakChip" title="Current streak"><span>🔥</span><b id="hudStreak">0</b></div>
+    </div>
+    <button class="hud-btn" id="muteBtn" title="Sound on/off (M)" aria-label="Toggle sound">🔊</button>
+    <button class="hud-btn" id="menuBtn" title="Teacher menu" aria-label="Open the teacher menu">⚙</button>
+    <div class="round-bar"><i id="roundFill"></i></div>
+  </header>
+
+  <!-- ============================== 2-tier lesson filter -->
+  <nav class="filters" aria-label="Lesson filter">
+    <div class="pillbar" id="tier1">
+      <div class="seg" id="modeSeg" role="radiogroup" aria-label="Round mode">
+        <button data-mode="row" class="on" title="Read the selection in book order">▶ In order</button>
+        <button data-mode="missed" title="Practice only the items that need practice">⟳ Missed</button>
+        <button data-mode="endless" title="Keep going with smart repetition">∞ Endless</button>
+      </div>
+      <div class="pills" id="secPills"></div>
+    </div>
+    <div class="pillbar" id="tier2"><div class="pills" id="rowPills"></div></div>
+  </nav>
+
+  <!-- ============================== Stage -->
+  <main class="stage" id="stage">
+    <canvas id="world" aria-label="Game world — tap to make the explorer wave"></canvas>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="petbadge" id="petBadge"></div>
+  </main>
+
+  <!-- ============================== Prompt + teacher controls -->
+  <section class="panel">
+    <div class="card" id="card">
+      <div class="card-top">
+        <span class="rowlabel" id="rowLabel"></span>
+        <span class="counter" id="counter"></span>
+        <span class="status" id="statusChip"></span>
+        <span class="spacer"></span>
+        <button class="mini" id="listenBtn" hidden title="Play the recorded reading">🔊 Listen</button>
+        <button class="mini" id="hintBtn" title="Show / hide the coaching hint (H)">💡 <span>Hint</span></button>
+      </div>
+      <div class="prompt-wrap">
+        <button class="nav prev" id="prevBtn" title="Previous item (←)" aria-label="Previous item">‹</button>
+        <div class="prompt" id="prompt" lang="ar" dir="rtl"></div>
+        <button class="nav next" id="nextBtn" title="Skip to the next item (→)" aria-label="Skip item">›</button>
+      </div>
+      <div class="hint" id="hint" hidden>
+        <div class="translit" id="translit"></div>
+        <div class="meaning" id="meaning"></div>
+        <div class="spell" id="spell" dir="rtl" lang="ar"></div>
+        <div class="tips" id="tips"></div>
+      </div>
+    </div>
+    <footer class="controls">
+      <button class="big retry" id="retryBtn"><span class="ico">✗</span><span>Try Again</span><kbd>X</kbd></button>
+      <button class="big correct" id="correctBtn"><span class="ico">✓</span><span>Correct</span><kbd>Space</kbd></button>
+    </footer>
+  </section>
+</div>
+
+<!-- ============================== Intro -->
+<div class="overlay" id="intro">
+  <div class="modal intro">
+    <div class="intro-badge" id="introBadge"></div>
+    <div class="intro-ar" id="introAr" lang="ar" dir="rtl"></div>
+    <h1 id="introTitle"></h1>
+    <p class="intro-blurb" id="introBlurb"></p>
+    <div class="intro-hero" id="introHero" hidden><img id="introHeroImg" alt=""><p id="introHeroText"></p></div>
+    <p class="intro-trail" id="introTrail"></p>
+    <div class="rulebox"><b>Teaching point</b><p id="introRule"></p></div>
+    <div class="howto">
+      <div><span>👧</span><p>The student reads the Arabic on screen <b>aloud</b>.</p></div>
+      <div><span>✓</span><p>You tap <b>Correct</b> — <b id="heroName">the explorer</b> performs a stunt!</p></div>
+      <div><span>✗</span><p>Tap <b>Try Again</b> for a gentle retry. The 💡 Hint button is there if you want it.</p></div>
+    </div>
+    <div class="intro-actions">
+      <button class="cta" id="startBtn">▶ Start lesson</button>
+      <button class="cta alt" id="startMissedBtn" hidden></button>
+    </div>
+    <p class="fine" id="introStats"></p>
+  </div>
+</div>
+
+<!-- ============================== Round summary -->
+<div class="overlay" id="summary" hidden>
+  <div class="modal summary">
+    <div class="salam" lang="ar" dir="rtl">وَالسَّلَامُ</div>
+    <h2 id="sumTitle">Round complete!</h2>
+    <div class="sum-stars" id="sumStars"></div>
+    <div class="sum-grid">
+      <div><b id="sumAcc">0%</b><span>Accuracy</span></div>
+      <div><b id="sumStreak">0</b><span>Longest streak</span></div>
+      <div><b id="sumCount">0</b><span>Items read</span></div>
+      <div><b id="sumTime">0:00</b><span>Time</span></div>
+    </div>
+    <h3 class="good">✓ Mastered</h3>
+    <div class="pillset good" id="sumGood" lang="ar" dir="rtl"></div>
+    <h3 class="warn">⟳ To review</h3>
+    <div class="pillset warn" id="sumWarn" lang="ar" dir="rtl"></div>
+    <div class="sum-actions">
+      <button class="cta alt" id="sumMissed">🔁 Replay missed</button>
+      <button class="cta" id="sumNext">➡ Next row</button>
+      <button class="cta alt" id="sumEndless">∞ Continue endless</button>
+      <a class="cta ghost" href="index.html">⌂ Home</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== Teacher menu -->
+<aside class="drawer" id="drawer" hidden>
+  <div class="drawer-head"><h2>Teacher menu</h2><button class="hud-btn" id="closeDrawer" aria-label="Close">✕</button></div>
+  <div class="drawer-body">
+    <section>
+      <h3>Round</h3>
+      <label class="opt"><input type="radio" name="missMode" value="stay" checked> After ✗, stay on the item until it is read correctly</label>
+      <label class="opt"><input type="radio" name="missMode" value="later"> After ✗, move on and bring it back later</label>
+      <label class="opt"><input type="checkbox" id="optReview" checked> Repeat missed items once more later in the round (spaced repetition)</label>
+      <label class="opt"><input type="checkbox" id="optAutoAudio"> Play the recorded reading after ✗ (when audio files are installed)</label>
+      <label class="opt"><input type="checkbox" id="optShuffle"> Shuffle the order (instead of book order)</label>
+      <label class="opt"><input type="checkbox" id="optMotion"> Reduce motion (no camera shake or zoom)</label>
+    </section>
+    <section>
+      <h3>Progress</h3>
+      <div class="progress-box" id="progressBox"></div>
+      <button class="danger" id="resetBtn">Reset this lesson’s progress</button>
+    </section>
+    <section>
+      <h3>About this lesson</h3>
+      <p id="aboutLesson"></p>
+    </section>
+    <section>
+      <h3>Keyboard</h3>
+      <ul class="keys">
+        <li><kbd>Space</kbd>/<kbd>Enter</kbd> Correct</li><li><kbd>X</kbd>/<kbd>Backspace</kbd> Try again</li>
+        <li><kbd>H</kbd> Hint</li><li><kbd>L</kbd> Listen</li><li><kbd>→</kbd> Skip</li><li><kbd>←</kbd> Previous</li><li><kbd>M</kbd> Mute</li>
+      </ul>
+    </section>
+    <section>
+      <details class="sprites">
+        <summary>🎨 Sprite Asset Prompts (OpenAI gpt-image)</summary>
+        <p class="fine" id="spriteStatus"></p>
+        <p class="fine">Generate transparent PNGs with <code>tools/generate-assets.mjs</code> and place them in <code>assets/<span id="themeKeyLbl"></span>/</code> next to this file. Missing sprites fall back to the built-in vector art.</p>
+        <div id="spriteList"></div>
+      </details>
+    </section>
+  </div>
+</aside>
+
+<script>
+window.LESSON = {{LESSON_JSON}};
+window.THEME = {{THEME_JSON}};
+window.SPRITE_MANIFEST = {{MANIFEST_JSON}};
+window.RIG = {{RIG_JSON}};
+window.ALL_LESSONS = {{INDEX_JSON}};
+</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>
