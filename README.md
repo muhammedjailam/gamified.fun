@@ -60,6 +60,8 @@ The build inlines everything into each lesson file.
 
 To preview with a local server: `node tools/serve.mjs` → http://localhost:8765
 
+To put the site online with Laravel Forge on a DigitalOcean droplet, see [DEPLOYMENT.md](DEPLOYMENT.md).
+
 ## Character sprites: AI cut-out rig
 
 The explorer and the companion pet in each world are cut-out puppets generated with OpenAI `gpt-image-2.6-flare`.
