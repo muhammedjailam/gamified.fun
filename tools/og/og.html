@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Social share card (1200×630). Rendered to art/home/og-image.png by tools/make-og.mjs. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Baloo+2:wght@700;800&family=Nunito:wght@800;900&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; font-family: 'Nunito', sans-serif; color: #1f2a44; background: #8fd3ff; }
+
+  /* the cast of heroes, full bleed, pushed right so the open book and the middle of the crowd show */
+  .art { position: absolute; inset: 0; background: url(../../art/home/raw/banner.png) no-repeat; background-size: 1040px auto; background-position: right -120px top -30px; }
+  /* a big cream "moon" disc on the left holds the words; its arc edge frames the heroes */
+  .disc { position: absolute; left: -330px; top: -210px; width: 1010px; height: 1050px; border-radius: 50%;
+    background: radial-gradient(70% 60% at 62% 45%, #fffdf4 0%, #fff7e0 70%, #ffeec4 100%);
+    box-shadow: 0 0 0 12px rgba(255, 255, 255, .85), 0 0 0 22px rgba(255, 196, 90, .55), 18px 0 50px rgba(120, 70, 0, .28); }
+  .spark { position: absolute; color: #ffc93c; font-size: 26px; text-shadow: 0 0 12px rgba(255, 201, 60, .8); }
+  .panel { position: absolute; left: 64px; top: 54px; width: 560px; }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .logo { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font-size: 54px; line-height: 1;
+    background: linear-gradient(135deg, #ffe066, #ff9a5a); border: 6px solid #fff; box-shadow: 0 7px 0 #e07a3a, 0 14px 24px rgba(224, 122, 58, .3); }
+  .brand h1 { margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 78px; line-height: .9; color: #fff;
+    -webkit-text-stroke: 11px #ff7a59; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0, 0, 0, .12); letter-spacing: -.5px; }
+  .ar { margin: 22px 0 0 4px; font-family: 'Amiri', serif; font-weight: 700; font-size: 46px; line-height: 1.4; color: #1d4f91; direction: rtl; text-align: left; }
+
+  .headline { margin: 18px 0 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 48px; line-height: 1.02; color: #1f2a44; letter-spacing: -.3px; }
+  .headline em { font-style: normal; color: #ff6f3c; }
+  .sub { margin: 14px 0 0; font-size: 22px; font-weight: 800; line-height: 1.35; color: #4a5878; max-width: 500px; }
+
+  .chips { display: flex; gap: 12px; margin-top: 26px; }
+  .chip { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px 10px 14px; border-radius: 999px; background: #fff;
+    font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 23px; line-height: 1; box-shadow: 0 5px 0 #c9dff2; white-space: nowrap; }
+  .chip i { font-style: normal; font-size: 24px; }
+  .chip.hot { background: linear-gradient(180deg, #ff9a5a, #ff6f3c); color: #fff; box-shadow: 0 5px 0 #d4502a; }
+
+  .url { position: absolute; right: 34px; bottom: 28px; padding: 10px 24px; border-radius: 999px; background: rgba(31, 42, 68, .82);
+    color: #fff; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: .3px; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+  .url b { color: #ffd34d; }
+</style>
+</head>
+<body>
+  <div class="art"></div>
+  <div class="disc"></div>
+  <span class="spark" style="left:612px;top:150px">✦</span>
+  <span class="spark" style="left:610px;top:520px;font-size:18px">✦</span>
+  <span class="spark" style="left:30px;top:560px;font-size:20px">✦</span>
+
+  <div class="panel">
+    <div class="brand">
+      <span class="logo">🌙</span>
+      <h1>Gamified.fun</h1>
+    </div>
+    <div class="ar" lang="ar">اَلْقَاعِدَةُ الْبَغْدَادِيَّةُ</div>
+    <p class="headline">Learn to read Arabic,<br><em>one adventure</em> at a time</p>
+    <p class="sub">15 reading games for kids. They read aloud, a grown-up cheers them on.</p>
+    <div class="chips">
+      <span class="chip hot"><i>▶</i> 15 lessons</span>
+      <span class="chip"><i>🦊</i> 15 hero friends</span>
+    </div>
+  </div>
+
+  <div class="url"><b>gamified</b>.fun</div>
+</body>
+</html>

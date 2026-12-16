@@ -11,6 +11,7 @@ There is no speech recognition and no multiple choice.
 | `index.html` | Kid-friendly home page: hero banner, big Play button for the next lesson, an All adventures button and a small progress bar; sound, grown-ups and reader icons sit at the top right. Separate screens for Adventures (lesson cards), Readers (choose, add or rename), My treasure (stars, streaks and progress in each lesson) and Grown-ups (guide, settings, progress backup/restore) |
 | `lesson-01-alphabet.html` … `lesson-15-wisdom-and-completion.html` | One self-contained game per lesson (≈240 KB each, no external scripts) |
 | `asset-manifest.json` | Sprite prompts, reading texts and SFX prompts used by the generator scripts |
+| `og-image.png` | 1200×630 share card for link previews (WhatsApp, Facebook, X, Slack…). Source: `tools/og/og.html`; re-render with `node tools/make-og.mjs`, which writes `art/home/og-image.png`. Share links point at `https://gamified.fun`; set `SITE_URL` when building for another address |
 
 | # | Lesson | Book page(s) | Items | World |
 |---|---|---|---|---|

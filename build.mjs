@@ -17,12 +17,26 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
 const DIST = path.join(ROOT, 'dist');
 const EMBED = process.argv.includes('--embed-fonts');
+/** Public address of the site: share cards need absolute URLs. Override with SITE_URL=https://… */
+const SITE_URL = (process.env.SITE_URL || 'https://gamified.fun').replace(/\/+$/, '');
 const ENGINE = ['core.js', 'arabic.js', 'world.js', 'hero.js', 'obstacles.js', 'obstacles2.js', 'game.js'];
 
 const read = (p) => fs.readFileSync(p, 'utf8');
 /** JSON that is safe inside a <script> element. */
 const js = (v) => JSON.stringify(v).replace(/</g, '\\u003c').replace(/[\u2028]/g, '\\u2028').replace(/[\u2029]/g, '\\u2029');
 const fill = (tpl, map) => tpl.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => (k in map ? map[k] : m));
+/** Open Graph + X card tags. The image is art/home/og-image.png (tools/make-og.mjs), copied to dist/og-image.png. */
+function socialMeta({ title, description, file }) {
+  const url = `${SITE_URL}/${file === 'index.html' ? '' : file}`, img = `${SITE_URL}/og-image.png`;
+  const alt = 'Gamified.fun: a crowd of cheerful cartoon explorer kids and animal friends around a glowing open book, with the words "Learn to read Arabic, one adventure at a time".';
+  return [
+    ['property', 'og:type', 'website'], ['property', 'og:site_name', 'Gamified.fun'], ['property', 'og:url', url],
+    ['property', 'og:title', title], ['property', 'og:description', description],
+    ['property', 'og:image', img], ['property', 'og:image:type', 'image/png'], ['property', 'og:image:width', '1200'], ['property', 'og:image:height', '630'], ['property', 'og:image:alt', alt],
+    ['name', 'twitter:card', 'summary_large_image'], ['name', 'twitter:title', title], ['name', 'twitter:description', description],
+    ['name', 'twitter:image', img], ['name', 'twitter:image:alt', alt],
+  ].map(([a, k, v]) => `<meta ${a}="${k}" content="${escHtml(v)}">`).concat(`<link rel="canonical" href="${escHtml(url)}">`).join('\n');
+}
 const escHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 // ------------------------------------------------------------- sprite prompts
@@ -111,6 +125,7 @@ for (const L of lessons) {
     THEME_COLOR: theme.ui.deep,
     DESCRIPTION: escHtml(`Gamified.fun — Lesson ${L.num}: ${L.titleEn}. A teacher-refereed Arabic reading game.`),
     TITLE: escHtml(`${L.num}. ${L.titleEn} — Gamified.fun`),
+    SOCIAL_META: socialMeta({ title: `${L.num}. ${L.titleEn} — Gamified.fun`, description: `Lesson ${L.num} of 15: ${L.titleEn}. A fun Arabic reading adventure for kids, following Al-Qāʿidah al-Baghdādiyyah.`, file: L.file }),
     EMBEDDED_FONTS: fonts,
     STYLE: css,
     LESSON_JSON: js(L),
@@ -127,12 +142,18 @@ for (const L of lessons) {
 
 // dashboard
 const dash = fill(read(path.join(SRC, 'dashboard.html')), {
+  SOCIAL_META: socialMeta({ title: 'Gamified.fun — Learn to read Arabic, one adventure at a time', description: '15 fun Arabic reading adventures for kids, following Al-Qāʿidah al-Baghdādiyyah, with 15 hero friends. Kids read aloud and a grown-up cheers them on.', file: 'index.html' }),
   INDEX_JSON: js(index), BUILD_DATE: new Date().toISOString().slice(0, 10), EMBEDDED_FONTS: fonts, TOTAL: String(lessons.reduce((s, L) => s + L.items.length, 0)),
   ART_BANNER: art('banner.webp'), ART_WELCOME: art('welcome.webp'), ART_TROPHY: art('trophy.webp'), ART_READING: art('reading.webp'),
 });
 fs.writeFileSync(path.join(DIST, 'index.html'), dash);
 written.push('index.html');
 console.log('  ✓ index.html (parent dashboard)');
+
+// share card for social previews
+const og = path.join(ROOT, 'art', 'home', 'og-image.png');
+if (fs.existsSync(og)) { fs.copyFileSync(og, path.join(DIST, 'og-image.png')); written.push('og-image.png'); console.log('  ✓ og-image.png (share card)'); }
+else console.warn('  ! art/home/og-image.png missing: run node tools/make-og.mjs');
 
 // asset manifest for the generator scripts
 const assetManifest = {
