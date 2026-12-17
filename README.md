@@ -70,7 +70,7 @@ Every animation is one transparent sheet of 16 whole-body frames (a 4×4 grid of
 
 | Animation | Plays when |
 |---|---|
-| `walk` | running between obstacles (in step with the run speed), trotting up to an obstacle |
+| `walk` | moving between obstacles (16 fps: one stride of two steps per second, up to about a third faster when hurrying), trotting up to an obstacle |
 | `idle` | waiting for the next reading |
 | `jump` | crouch, take-off, rising, apex, falling and landing frames are picked from the stunt's height and speed; tucked flips and rolls spin the apex frame |
 | `cheer` | correct-answer celebrations, waving, arms-up stunt moments |

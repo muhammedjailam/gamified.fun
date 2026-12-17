@@ -2033,6 +2033,7 @@ class Hero {
     this.blinkT = 2; this.blink = 0; this.scarf = Array.from({ length: 7 }, () => ({ x: 0, y: 0 }));
     this.afterimages = []; this.trail = false; this.speedFx = 0;
     this.anim = { a: 'idle', t: 0 }; this.prevY = 0; this.prevLeg = 0; this.airT = 9;
+    this.walkF = 0; this.pace = 1;   // sprite walk clock (frames) and speed relative to the normal pace
   }
   /** Choose the sprite-strip frame that matches the current pose. */
   pickFrame(dt) {
@@ -2053,7 +2054,11 @@ class Hero {
     if (this.anim.a !== a) this.anim = { a, t: 0 }; else this.anim.t += dt;
     const S = A[a];
     if (i == null) {
-      if (a === 'walk' && st === 'run' && !this.stunt) i = Math.floor((this.phase / TAU) * S.n);   // in step with the run speed
+      if (a === 'walk' && st === 'run' && !this.stunt) {
+        // one cycle (two steps) per second at the normal pace, a little quicker when hurrying; same on every screen size
+        this.walkF += dt * S.fps * clamp(Math.sqrt(this.pace), 0.7, 1.35);
+        i = Math.floor(this.walkF);
+      }
       else if (a === 'sit') { const f = Math.floor(this.anim.t * S.fps); i = f < 4 ? f : 4 + ((f - 4) % 8); }   // plop, then sway seated
       else { const f = Math.floor(this.anim.t * S.fps); i = S.loop ? f : Math.min(S.n - 1, f); }
     }
@@ -2104,8 +2109,10 @@ class Hero {
     if (this.stunt) this.stunt(p, this);
     return p;
   }
-  update(dt, runSpeed) {
+  /** runSpeed: px/s of ground scroll; Hh: hero height in px (to read the speed in hero heights per second). */
+  update(dt, runSpeed, Hh) {
     this.t += dt; this.stateT += dt;
+    if (Hh > 0) this.pace = runSpeed / Hh / 2.5;   // 2.5 Hh/s is the normal approach speed
     const tgt = this.computeTarget(dt, runSpeed);
     const k = this.stunt ? 1 : 1 - Math.exp(-dt * 16);
     POSE_KEYS.forEach((key) => { this.pose[key] = lerp(this.pose[key], tgt[key], k); });
@@ -3922,7 +3929,7 @@ function obstaclesFor(theme) {
       const pxSpeed = dt > 0 ? ((this.dist - prevDist) / dt) * Hh : 0;
       this.world.update(dt, pxSpeed);
       this.world.scroll = this.dist * Hh;
-      this.hero.update(dt, pxSpeed);
+      this.hero.update(dt, pxSpeed, Hh);
       const resting = this.phase === 'wait' || this.paused;
       this.pet.update(dt, this.hx - Hh * 0.55, this.gy - Hh * (resting ? 1.45 : 1.75), resting);
       this.fx.update(dt);

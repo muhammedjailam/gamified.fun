@@ -167,7 +167,7 @@
       const pxSpeed = dt > 0 ? ((this.dist - prevDist) / dt) * Hh : 0;
       this.world.update(dt, pxSpeed);
       this.world.scroll = this.dist * Hh;
-      this.hero.update(dt, pxSpeed);
+      this.hero.update(dt, pxSpeed, Hh);
       const resting = this.phase === 'wait' || this.paused;
       this.pet.update(dt, this.hx - Hh * 0.55, this.gy - Hh * (resting ? 1.45 : 1.75), resting);
       this.fx.update(dt);
