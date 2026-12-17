@@ -1,0 +1,47 @@
+{
+ "standH": 256,
+ "anims": {
+  "walk": {
+   "n": 16,
+   "w": 216,
+   "h": 263,
+   "fps": 16,
+   "loop": true
+  },
+  "idle": {
+   "n": 16,
+   "w": 216,
+   "h": 269,
+   "fps": 10,
+   "loop": true
+  },
+  "jump": {
+   "n": 16,
+   "w": 265,
+   "h": 258,
+   "fps": 16,
+   "loop": false
+  },
+  "cheer": {
+   "n": 16,
+   "w": 190,
+   "h": 254,
+   "fps": 16,
+   "loop": true
+  },
+  "wobble": {
+   "n": 16,
+   "w": 212,
+   "h": 257,
+   "fps": 14,
+   "loop": true
+  },
+  "sit": {
+   "n": 16,
+   "w": 234,
+   "h": 290,
+   "fps": 12,
+   "loop": false
+  }
+ }
+}

@@ -89,8 +89,18 @@ function rigFor(themeKey) {
   if (!fs.existsSync(meta)) return null;
   const parts = JSON.parse(read(meta)), info = parts._meta || {};
   delete parts._meta;
+  // with sprite sequences the limbs are unused: keep the portrait head and the pet only
+  if (fs.existsSync(path.join(ROOT, 'art', 'sprites', themeKey, 'sprites.json'))) for (const k of Object.keys(parts)) if (!['head_neutral', 'pet_body', 'pet_wing'].includes(k)) delete parts[k];
   for (const [k, m] of Object.entries(parts)) m.src = 'data:image/webp;base64,' + fs.readFileSync(path.join(dir, `${k}.webp`)).toString('base64');
   return { theme: themeKey, meta: info, parts };
+}
+/** Sprite-sequence strips for a theme (art/sprites/<theme>/, tools/make-sprites.mjs + process_sprites.py), inlined as data URIs. */
+function spritesFor(themeKey) {
+  const dir = path.join(ROOT, 'art', 'sprites', themeKey), meta = path.join(dir, 'sprites.json');
+  if (!fs.existsSync(meta)) return null;
+  const def = JSON.parse(read(meta));
+  for (const [k, m] of Object.entries(def.anims)) m.src = 'data:image/webp;base64,' + fs.readFileSync(path.join(dir, `${k}.webp`)).toString('base64');
+  return def;
 }
 const lessons = LESSONS.map(resolveLesson);
 
@@ -132,12 +142,13 @@ for (const L of lessons) {
     THEME_JSON: js(theme),
     MANIFEST_JSON: js(manifest),
     RIG_JSON: js(rigFor(L.themeKey)),
+    SPRITES_JSON: js(spritesFor(L.themeKey)),
     INDEX_JSON: js(index.map(({ id, num, file, titleEn }) => ({ id, num, file, titleEn }))),
     SCRIPT: script,
   });
   fs.writeFileSync(path.join(DIST, L.file), html);
   written.push(L.file);
-  console.log(`  ✓ ${L.file.padEnd(38)} ${String(L.items.length).padStart(4)} items  ${(html.length / 1024).toFixed(0)} KB${rigFor(L.themeKey) ? '  (sprite rig)' : ''}`);
+  console.log(`  ✓ ${L.file.padEnd(38)} ${String(L.items.length).padStart(4)} items  ${(html.length / 1024).toFixed(0)} KB${spritesFor(L.themeKey) ? '  (sprite sequences)' : rigFor(L.themeKey) ? '  (sprite rig)' : ''}`);
 }
 
 // dashboard

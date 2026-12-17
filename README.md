@@ -63,19 +63,23 @@ To preview with a local server: `node tools/serve.mjs` → http://localhost:8765
 
 To put the site online with Laravel Forge on a DigitalOcean droplet, see [DEPLOYMENT.md](DEPLOYMENT.md).
 
-## Character sprites: AI cut-out rig
+## Character sprites: AI sprite sequences
 
-The explorer and the companion pet in each world are cut-out puppets generated with OpenAI `gpt-image-2.6-flare`.
-Each character is built from separate parts, all embedded in the lesson file as WebP, so each game stays a single offline file:
+Each explorer is animated from sprite-sheet sequences generated with OpenAI `gpt-image-2.6-flare`, not stitched from separate body parts.
+Every animation is one transparent sheet of 16 whole-body frames (a 4×4 grid of 256 × 384 cells), drawn from the hero's full-body reference so the character looks the same throughout:
 
-* head in 4 expressions (neutral, blink, joy, surprise)
-* torso
-* upper arm and forearm with hand
-* thigh and shin with boot
-* the pet's body, plus a separate flapping wing for birds
+| Animation | Plays when |
+|---|---|
+| `walk` | running between obstacles (in step with the run speed), trotting up to an obstacle |
+| `idle` | waiting for the next reading |
+| `jump` | crouch, take-off, rising, apex, falling and landing frames are picked from the stunt's height and speed; tucked flips and rolls spin the apex frame |
+| `cheer` | correct-answer celebrations, waving, arms-up stunt moments |
+| `wobble` | teetering and balancing in a retry |
+| `sit` | the gentle bump-and-sit retry |
 
-The game's skeletal animation rotates each part around its joint, so all 35 stunts, the run cycle and the retry stumbles animate smoothly at 60 fps.
-The face changes expression with the action (cheer, surprise, blink).
+Stunts still move, turn, squash and stretch the whole sprite, so all 35 stunts work with any hero.
+The frames are embedded in each lesson file as WebP strips (about 140 KB per animation), so each game stays a single offline file.
+The companion pet still uses its body (+ wing) cut-out. A world without sprite sequences falls back to the cut-out rig, then to the built-in vector character.
 
 ### The cast
 
@@ -128,21 +132,27 @@ The original 14 obstacles are in `src/engine/obstacles.js`; the 21 themed ones a
 Pipeline (keys from `.env.txt`, never printed):
 
 ```powershell
-node tools/make-rig.mjs --theme oasis
+node tools/make-rig.mjs --theme oasis --only base
 ```
 
 ```powershell
-python tools/process_rig.py --theme oasis
+node tools/make-sprites.mjs --theme oasis
+```
+
+```powershell
+python tools/process_sprites.py --theme oasis
 ```
 
 ```powershell
 node build.mjs
 ```
 
-* `make-rig.mjs` first generates a full-body reference (`art/raw/<theme>/base.png`).
-  It then generates every part with that reference attached, so the face, colours and outlines match. Use `--all` for every world, `--parts head_joy,torso --force` to redo specific parts, and `--model gpt-image-2.6-sunburst` for the slower model.
-* `process_rig.py` removes soft alpha halos, crops each part, finds the joints (neck by skin colour, waist by sash colour, limb ends), makes darker copies for the far arm and leg, and writes `art/rig/<theme>/` (`*.webp` + `rig.json`).
-* Body proportions come from each hero's own reference: `tools/fit_torso.py` fits the torso sprite onto `base.png` (image matching over scale and stretch). That gives where the neck, sash and hem sit, how wide the tunic is, and how wide the trousers are. Heads are placed the same way: `fit_part` fits the neutral head onto `base.png`, and each other expression onto the neutral head. Each head's neck pivot and size are measured from that fit, so the head sits exactly where it does on the reference and never jumps between expressions (scarves and hijab drapes don't confuse it). `RG` in `src/engine/hero.js` turns this into the neck height, head size, hips, leg and arm lengths, and limb thickness. Add `--debug <folder>` to `process_rig.py` to see each fit overlaid on its reference. Any world without a rig falls back to the built-in vector character.
+* `make-rig.mjs --only base` generates the hero's full-body reference (`art/raw/<theme>/base.png`). All 15 worlds already have one.
+* `make-sprites.mjs` generates one sheet per animation (`art/raw/<theme>/anim_<name>.png`) with the reference attached. Each prompt starts *"Create transparent sprites sequence for a game character animation. The character is walking. Character dimensions must be 384 by 256…"*, then spells out the key poses frame by frame (`ANIMS` in the script). Use `--all` for every world, `--anims walk,jump --force` to redo specific sheets, and `--quality medium` for cheaper drafts. That is 6 images per world.
+* `process_sprites.py` removes the soft alpha halo, finds the 16 frames (blobs grouped by grid cell, with a plain grid cut as fallback), anchors each frame at its feet under the head and torso so the body doesn't jitter, scales all of a world's animations alike (by silhouette area), and packs each into a strip: `art/sprites/<theme>/<name>.webp` + `sprites.json` (frame size, fps, loop). Add `--debug <folder>` to see each strip on a plain background. If a sheet comes back with the wrong number of frames, it says so: regenerate it with `--force`.
+* Frame choice is `Hero.pickFrame` in `src/engine/hero.js`.
+
+The older cut-out rig pipeline (`make-rig.mjs` parts → `process_rig.py` → `art/rig/`) is still there for the companion pets and the portrait heads on the start screen and home page.
 
 ## Optional: AI sprites and audio
 
@@ -167,7 +177,7 @@ node tools/generate-assets.mjs --sfx
 
 (`python tools/generate_assets.py` takes the same flags.) Then run `node build.mjs` again.
 
-* Obstacle sprites → `dist/assets/<theme>/<name>.png`: optional painted versions of the pillar, boulder and chest (OpenAI image model, transparent background), 45 in all. The characters come from the cut-out rig above.
+* Obstacle sprites → `dist/assets/<theme>/<name>.png`: optional painted versions of the pillar, boulder and chest (OpenAI image model, transparent background), 45 in all. The characters come from the sprite sequences above.
 * Readings → `dist/audio/<Lxx>/<itemId>.mp3`: ElevenLabs `eleven_multilingual_v2`, 704 in all. A **🔊 Listen** button appears in the games when these files exist.
   **Listen to them before use.** Text-to-speech can mispronounce fully-voweled Arabic, and especially Qurʾānic text. Replace any wrong file with a recording by a qualified teacher, using the same file name.
 * SFX → `dist/audio/sfx/*.mp3`: ElevenLabs sound generation, 9 files. They replace the synthesised sounds.

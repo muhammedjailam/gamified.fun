@@ -28,6 +28,25 @@ function loadRig(def) {
   return rig;
 }
 const RIG = loadRig(window.RIG);
+
+/* ---------------------------------------------------------- sprite sequences
+ * AI-generated whole-body animation strips (tools/make-sprites.mjs →
+ * process_sprites.py → embedded by build.mjs as window.SPRITES). Each strip is
+ * a row of equal cells with the feet at the bottom centre. When the walk strip
+ * is loaded these replace the cut-out rig; stunts still move, turn and squash
+ * the whole sprite through the pose, and pick the frame that matches it.     */
+const SHEETS = (() => {
+  const def = window.SPRITES, set = { anims: {}, standH: (def && def.standH) || 256, ready: false };
+  if (!def || !def.anims) return set;
+  Object.entries(def.anims).forEach(([k, m]) => {
+    const img = new Image();
+    img.onload = () => { set.anims[k] = Object.assign({ img }, m); set.ready = !!set.anims.walk; };
+    img.src = m.src;
+  });
+  return set;
+})();
+/** Standing sprite height in pose units (100 = Hh), matching the rig's proportions. */
+const SHEET_STAND = 110;
 /** Rig skeleton (units: 1/100 hero height, feet at y = 0). */
 /**
  * Rig proportions (units: Hh/100, feet at 0, up is negative). Built per character from
@@ -54,6 +73,32 @@ class Hero {
     this.stunt = null;              // function(pose, t) supplied by an obstacle choreography
     this.blinkT = 2; this.blink = 0; this.scarf = Array.from({ length: 7 }, () => ({ x: 0, y: 0 }));
     this.afterimages = []; this.trail = false; this.speedFx = 0;
+    this.anim = { a: 'idle', t: 0 }; this.prevY = 0; this.prevLeg = 0; this.airT = 9;
+  }
+  /** Choose the sprite-strip frame that matches the current pose. */
+  pickFrame(dt) {
+    const p = this.pose, st = this.state, A = SHEETS.anims;
+    const vy = dt > 0 ? (p.y - this.prevY) / dt : 0, legV = dt > 0 ? Math.abs(p.legL - this.prevLeg) / dt : 0;
+    this.prevY = p.y; this.prevLeg = p.legL;
+    const air = p.y > 6;
+    this.airT = air ? 0 : this.airT + dt;
+    let a = 'idle', i = null;
+    if (st === 'sit' || p.eyes === 'dizzy') a = 'sit';
+    else if (p.eyes === 'wide') a = 'wobble';
+    else if (p.kneeL > 1.7 && p.legL > 1.2) { a = 'jump'; i = 8; }                     // tucked (flips, rolls)
+    else if (air && (st === 'stunt' || this.stunt)) { a = 'jump'; i = vy > 160 ? 4 : vy > 50 ? 5 : vy > -50 ? 7 : vy > -160 ? 10 : 12; }
+    else if (!air && p.sy < 0.95) { a = 'jump'; i = this.airT < 0.5 ? 14 : 2; }       // crouch / landing squash
+    else if (st === 'celebrate' || st === 'wave' || (p.armL > 2 && (p.eyes === 'happy' || p.mouth === 'open'))) a = 'cheer';
+    else if ((st === 'run' && !this.stunt) || legV > 2) a = 'walk';
+    if (!A[a]) a = A.idle ? 'idle' : 'walk';
+    if (this.anim.a !== a) this.anim = { a, t: 0 }; else this.anim.t += dt;
+    const S = A[a];
+    if (i == null) {
+      if (a === 'walk' && st === 'run' && !this.stunt) i = Math.floor((this.phase / TAU) * S.n);   // in step with the run speed
+      else if (a === 'sit') { const f = Math.floor(this.anim.t * S.fps); i = f < 4 ? f : 4 + ((f - 4) % 8); }   // plop, then sway seated
+      else { const f = Math.floor(this.anim.t * S.fps); i = S.loop ? f : Math.min(S.n - 1, f); }
+    }
+    p.frame = { a, i: ((i % S.n) + S.n) % S.n };
   }
   setState(s) { if (this.state !== s) { this.state = s; this.stateT = 0; } }
   /** Compute the target pose for the current state. */
@@ -110,6 +155,7 @@ class Hero {
     this.blinkT -= dt;
     if (this.blinkT < 0) { this.blink = 0.14; this.blinkT = rand(2, 4.5); }
     this.blink = Math.max(0, this.blink - dt);
+    if (SHEETS.ready) this.pickFrame(dt);
     // after-images during dashes
     if (this.trail) this.afterimages.push({ pose: { ...this.pose }, life: 0 });
     this.afterimages.forEach((a) => (a.life += dt));
@@ -161,6 +207,7 @@ class Hero {
       ctx.fillStyle = p.board.color || '#ffb347'; ctx.beginPath(); ctx.ellipse(0, 0, 34 * s, 5 * s, 0, 0, TAU); ctx.fill();
       ctx.fillStyle = 'rgba(255,255,255,0.5)'; ctx.fillRect(-26 * s, -1.5 * s, 52 * s, 1.5 * s); ctx.restore();
     }
+    if (SHEETS.ready && p.frame) { this._drawSheet(ctx, s, p); ctx.restore(); return; }
     if (RIG.hero) { this._drawRig(ctx, s, p); ctx.restore(); return; }
     // scarf / headwrap tail (behind)
     const headX = 2 * s, headY = -86 * s;
@@ -208,6 +255,15 @@ class Hero {
     const hand = this._limb(ctx, 3 * s, shY + 4 * s, p.armL, 15 * s, p.armL + p.elbowL, 14 * s, 7.5 * s, c.tunic, c.skin, 4.6 * s);
     this._prop(ctx, hand[0], hand[1], s, c.prop);
     ctx.restore();
+  }
+  /** Draw the current sprite-strip frame with its feet at the origin. */
+  _drawSheet(ctx, s, p) {
+    const S = SHEETS.anims[p.frame.a], k = (SHEET_STAND * s) / SHEETS.standH;
+    // the walk frames carry their own stride and posture: undo the run lean and
+    // the seated drop the vector poses use (the sit frames already sit on the ground)
+    if (p.frame.a === 'walk') ctx.rotate(-p.lean * 0.7);
+    if (p.frame.a === 'sit' && p.y < 0) ctx.translate(0, p.y * s);
+    ctx.drawImage(S.img, p.frame.i * S.w, 0, S.w, S.h, (-S.w / 2) * k, -S.h * k, S.w * k, S.h * k);
   }
   /** Draw one hanging cut-out segment from joint (x, y) at angle a; returns the next joint. */
   _seg(ctx, name, x, y, a, len, s) {

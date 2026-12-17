@@ -701,7 +701,7 @@
         list.appendChild(d);
       });
       const upd = () => {
-        $('spriteStatus').textContent = `${RIG.hero ? 'Explorer & companion: AI-generated cut-out sprite rig (head, torso, arms, legs animated separately). ' : 'Explorer & companion: built-in vector art. '}${scene.sprites.count()} of ${MANIFEST.length} optional obstacle sprites loaded for “${THEME_DEF.name}”.`;
+        $('spriteStatus').textContent = `${SHEETS.ready ? `Explorer: AI-generated sprite sequences (${Object.keys(SHEETS.anims).join(', ')}; ${Object.values(SHEETS.anims)[0].n} frames each). ` : RIG.hero ? 'Explorer & companion: AI-generated cut-out sprite rig (head, torso, arms, legs animated separately). ' : 'Explorer & companion: built-in vector art. '}${scene.sprites.count()} of ${MANIFEST.length} optional obstacle sprites loaded for “${THEME_DEF.name}”.`;
         list.querySelectorAll('[data-ok]').forEach((el) => { el.textContent = scene.sprites.get(el.dataset.ok) ? '✓ loaded' : ''; });
       };
       upd(); setTimeout(upd, 1500); setTimeout(upd, 5000);
